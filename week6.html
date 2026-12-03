@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W6 · Health &amp; Insurance · Prime English A2</title>
+<style>
+:root{--cream:#F7F1E8;--paper:#FFFCF7;--terra:#C0643F;--brown:#4A2E22;--ink:#3B2A20;--green:#5E8C61;--line:#E2D3C1;--soft:#F3E7D8;--blue:#4F6D8A;--bad:#B5452B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;line-height:1.5}
+h1,h2,h3{font-family:"Playfair Display",Georgia,"Times New Roman",serif;color:var(--brown);margin:0}
+a{color:var(--terra)}
+button{font:inherit;cursor:pointer}
+.en{font-style:italic}
+.hidden{display:none!important}
+
+/* header */
+header{background:var(--brown);color:var(--cream);position:sticky;top:0;z-index:20;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.hbar{max-width:1060px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand small{display:block;font-family:Inter,Arial,sans-serif;font-size:11px;font-weight:400;opacity:.75;letter-spacing:.04em}
+.who{margin-left:auto;display:flex;gap:6px;align-items:center;font-size:13px}
+.who button{background:transparent;border:1px solid rgba(247,241,232,.5);color:var(--cream);border-radius:20px;padding:4px 12px}
+.who button.on{background:var(--terra);border-color:var(--terra)}
+nav.tabs{max-width:1060px;margin:0 auto;padding:0 10px 8px;display:flex;gap:6px;overflow-x:auto}
+nav.tabs a{flex:0 0 auto;color:var(--cream);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:20px;background:rgba(255,255,255,.08)}
+nav.tabs a.on{background:var(--terra)}
+nav.tabs a .ok{color:#BFE3C0}
+
+main{max-width:1060px;margin:0 auto;padding:20px 16px 80px}
+.hero{background:var(--brown);color:var(--cream);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+.hero h1{color:var(--cream);font-size:32px;line-height:1.15}
+.hero .tag{display:inline-block;background:var(--terra);color:#fff;border-radius:20px;padding:2px 12px;font-size:12px;margin-bottom:8px}
+.hero p{margin:8px 0 0;opacity:.95}
+.hero .meta{font-size:14px;opacity:.85}
+.skill{display:inline-block;background:var(--green);color:#fff;border-radius:14px;padding:2px 10px;font-size:12px;margin-right:6px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.stepcard{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px;transition:.15s}
+.stepcard:hover{border-color:var(--terra);transform:translateY(-2px)}
+.stepcard .n{font-family:"Playfair Display",Georgia,serif;font-size:28px;color:var(--terra);line-height:1}
+.stepcard b{font-size:16px;color:var(--brown)}
+.stepcard .s{font-size:13px;color:#6B5444}
+.bar{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:auto}
+.bar i{display:block;height:100%;background:var(--green)}
+
+.box{background:var(--paper);border-left:4px solid var(--terra);border-radius:8px;padding:12px 16px;margin:12px 0}
+.box.green{border-left-color:var(--green)}
+
+/* tasks */
+.task{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(74,46,34,.05)}
+.task.book{border-left:5px solid #A8549E}
+.task.new{border-left:5px solid var(--green)}
+.th{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.th h3{font-size:20px}
+.th .num{font-family:"Playfair Display",Georgia,serif;color:var(--terra);font-weight:700;font-size:20px}
+.pill{font-size:12px;border-radius:10px;padding:1px 8px;background:var(--soft);color:#6B5444}
+.pill.new{background:#DDEBD9;color:#2E5B32}
+.pill.book{background:#E9DDF0;color:#6A2A6E}
+.pill.cut{background:#F3D9CB;color:#8A3B1E}
+.instr{background:var(--soft);border-radius:8px;padding:8px 12px;font-size:15px;margin:6px 0 12px}
+.hint{font-size:13px;color:#6B5444;margin:4px 0 8px}
+.card{background:#fff;border:2px dashed var(--terra);border-radius:12px;padding:12px 16px;margin:8px 0 12px}
+.card h4{margin:0 0 6px;color:var(--brown)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.btn{background:var(--terra);color:#fff;border:0;border-radius:24px;padding:8px 16px;font-size:14px;text-decoration:none;display:inline-block}
+.btn:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;color:var(--terra);border:1.5px solid var(--terra)}
+.btn.dark{background:var(--brown)}
+.btn.green{background:var(--green)}
+.btn.small{padding:4px 10px;font-size:13px}
+.btn.recording{background:var(--bad);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.7}}
+.res{font-weight:600;color:var(--brown)}
+.key{background:#E8F0E6;border-radius:8px;padding:10px 14px;margin-top:10px;font-size:15px}
+.say{background:var(--soft);border:0;border-radius:50%;width:32px;height:32px;flex:0 0 auto}
+.say:hover{background:#EBD9C3}
+
+.list,.qs{display:flex;flex-direction:column;gap:8px}
+.row,.q{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 10px;border-radius:10px;border:1px solid transparent;background:#FDF9F3}
+.q{flex-direction:column;align-items:flex-start}
+.qt{font-size:15px}
+.row .w{min-width:130px;font-weight:600}
+select,input[type=text],textarea{font:inherit;border:1.5px solid var(--line);border-radius:8px;padding:6px 10px;background:#fff;color:var(--ink)}
+select:focus,input:focus,textarea:focus{outline:none;border-color:var(--terra)}
+textarea{width:100%;resize:vertical}
+.good{border-color:var(--green)!important;background:#EEF6EC!important}
+.bad{border-color:var(--bad)!important;background:#FBECE7!important}
+.opts{display:flex;gap:6px;flex-wrap:wrap}
+.opt{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:5px 14px;font-size:14px}
+.opt.on{background:var(--brown);border-color:var(--brown);color:#fff}
+.fb{font-size:13px;color:#6B5444}
+.gapq{flex-direction:row}
+.gapq input{width:140px}
+.bank{background:var(--soft);padding:6px 12px;border-radius:8px;font-size:14px}
+.note{font-size:12px;color:#6B5444}
+
+.pool{display:flex;flex-wrap:wrap;gap:8px;min-height:46px;padding:10px;border:2px dashed var(--line);border-radius:12px;margin-bottom:10px}
+.chip{background:#fff;border:1.5px solid var(--brown);border-radius:20px;padding:5px 12px;font-size:14px}
+.chip.picked{background:var(--terra);color:#fff;border-color:var(--terra);transform:scale(1.06)}
+.buckets{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.bucket{border:2px solid var(--line);border-radius:12px;padding:8px;min-height:120px;background:#FDF9F3;cursor:pointer}
+.bucket:hover{border-color:var(--terra)}
+.bh{font-weight:700;color:var(--brown);margin-bottom:6px;font-size:14px}
+.zone{display:flex;flex-wrap:wrap;gap:6px}
+
+ol.order{padding-left:0;list-style:none;counter-reset:o;display:flex;flex-direction:column;gap:6px;margin:0}
+.ord{counter-increment:o;display:flex;align-items:center;gap:10px;background:#FDF9F3;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.ord::before{content:counter(o);font-weight:700;color:var(--terra);min-width:18px}
+.ord .en{flex:1}
+.arrows button{border:1px solid var(--line);background:#fff;border-radius:6px;width:32px;height:30px;margin-left:2px}
+
+table.t{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0}
+table.t th{background:var(--terra);color:#fff;text-align:left;padding:6px 8px;font-weight:600}
+table.t td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top;background:#fff}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-bottom:12px}
+.pair{display:flex;align-items:center;gap:8px;background:#FDF9F3;border-radius:10px;padding:6px 10px}
+.vs{color:#A08A78;font-size:12px}
+.game{background:var(--soft);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.big{font-size:18px;font-weight:600;color:var(--brown)}
+.chain{font-size:20px;background:#fff;border-radius:10px;padding:10px 14px;min-height:48px;width:100%}
+.rec{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--soft);border-radius:12px;padding:10px 12px;margin-top:10px}
+.checklist{display:flex;flex-direction:column;gap:4px;margin-top:10px;font-size:15px}
+.chk{display:flex;gap:8px;align-items:flex-start}
+.cnt{font-size:13px;color:#6B5444}
+.cnt.okc{color:var(--green);font-weight:600}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.form label{display:flex;flex-direction:column;font-size:13px;color:#6B5444;gap:3px}
+.rate{display:flex;align-items:center;gap:8px;justify-content:space-between;background:#FDF9F3;border-radius:10px;padding:8px 10px;flex-wrap:wrap}
+.rate .opts .opt{min-width:40px}
+.submit{background:var(--brown);color:var(--cream);border-radius:14px;padding:18px 20px;margin-top:24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.submit p{margin:0;flex:1;min-width:220px}
+.out{background:#E8F0E6;border-radius:10px;padding:10px 14px;margin-top:16px}
+
+/* thursday */
+.stagenav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.stagenav button{border:1.5px solid var(--line);background:var(--paper);border-radius:20px;padding:6px 12px;font-size:14px}
+.stagenav button.on{background:var(--brown);color:#fff;border-color:var(--brown)}
+.stage{background:var(--paper);border:2px solid var(--terra);border-radius:16px;padding:18px 20px}
+.sth{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px dashed var(--terra);padding-bottom:8px;margin-bottom:12px}
+.sth h2{font-size:24px}
+.timer{display:inline-flex;align-items:center;gap:6px;background:var(--brown);color:#fff;border-radius:20px;padding:3px 6px 3px 12px;font-variant-numeric:tabular-nums}
+.timer .tm.late{color:#FFB199}
+.timer .btn{background:rgba(255,255,255,.15)}
+.screen{font-size:19px}
+.screen li{margin:4px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px;text-align:center;min-height:110px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px}
+.tile .e{font-size:44px;line-height:1}
+.tile .a{font-size:14px;color:var(--green);font-weight:600}
+.fix{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#FDF9F3;border-radius:10px;padding:8px 12px;margin:6px 0}
+.fix .wrong{color:var(--bad);text-decoration:line-through;text-decoration-thickness:1px}
+.fix .right{color:var(--green);font-weight:600}
+.scale{display:flex;gap:6px;flex-wrap:wrap}
+.scale button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:16px}
+.scale button.on{background:var(--terra);color:#fff;border-color:var(--terra)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.teacher{background:#EEF3F8;border:2px solid var(--blue);border-radius:12px;padding:10px 14px;margin:14px 0}
+.teacher>summary{cursor:pointer;font-weight:700;color:#2F4A63}
+.teacher table.t th{background:var(--blue)}
+.teacher p,.teacher li{font-size:15px}
+.copyrow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(40,25,18,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.modal>div{background:var(--paper);border-radius:16px;padding:20px;max-width:560px;width:100%;max-height:90vh;overflow:auto}
+.modal textarea{height:180px;font-size:13px}
+
+/* presentation mode */
+body.present header,body.present .teacher,body.present .noshow{display:none!important}
+body.present main{max-width:1280px}
+body.present .stage{font-size:21px}
+body.present .screen{font-size:24px}
+.exitp{display:none}
+body.present .exitp{display:block;position:fixed;right:14px;bottom:14px;z-index:30}
+.video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;margin:8px 0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:600px){.hero h1{font-size:26px}.th h3{font-size:18px}.screen{font-size:17px}}
+@media print{header,.actions,.submit,.noshow{display:none!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hbar">
+    <a class="brand" href="#">Prime English A2<small>Relocation &amp; Business · Week 6</small></a>
+    <div class="who" id="who"></div>
+  </div>
+  <nav class="tabs" id="tabs"></nav>
+</header>
+<main id="app"></main>
+<button class="btn dark exitp" onclick="togglePresent()">✕ Выйти из режима показа</button>
+
+<script>
+/* =========================================================
+   НАСТРОЙКИ — меняйте только этот блок
+   ========================================================= */
+const SETTINGS = {
+  week: "W6",
+  weekTitle: "Health & Insurance",
+  dates: "30.11–06.12",
+  lessonDate: "Чт 03.12",
+  lessonTime: "10:00–11:30",
+  writingDeadline: "Вс 06.12, 20:00",
+  voiceDeadline: "Ср 02.12, 20:00",
+  zoom: "https://us06web.zoom.us/j/85776686414",
+  submitUrl: "https://script.google.com/macros/s/AKfycbyUfszIOTUhCpQ1vvioBkGqOFuYeO3QfKx7Jdle5xkWTTMWnd3qYrABDaFJenXmbNN_/exec",
+  students: ["Tatiana", "Faina"],
+  videoId: "d_4TVWhqX4E",
+  voaPage: "https://learningenglish.voanews.com/a/lets-learn-english-lesson-27-i-cant-come-in/3457316.html",
+  home: "./"
+};
+/* Режим преподавателя: откройте страницу с ?teacher=1 в конце адреса */
+const TEACHER = new URLSearchParams(location.search).has("teacher");
+
+/* ========== helpers ========== */
+const $ = (s, el = document) => el.querySelector(s);
+function h(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v === false || v == null) continue;
+    if (k === "class") e.className = v;
+    else if (k === "html") e.innerHTML = v;
+    else if (k.startsWith("on") && typeof v === "function") e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v);
+  }
+  kids.flat(Infinity).forEach(c => { if (c == null || c === false) return; e.append(c.nodeType ? c : document.createTextNode(c)); });
+  return e;
+}
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const norm = s => String(s || "").toLowerCase().replace(/[’`]/g, "'").replace(/[.,!?;:]/g, "").replace(/\s+/g, " ").trim();
+const alnum = s => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const mark = (el, good) => { el.classList.remove("good", "bad"); el.classList.add(good ? "good" : "bad"); };
+const store = {
+  get(k, d) { try { const v = JSON.parse(localStorage.getItem("pe-w6:" + k)); return v ?? d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem("pe-w6:" + k, JSON.stringify(v)); } catch (e) {} }
+};
+function copyText(text, btn) {
+  const done = () => { if (btn) { const o = btn.textContent; btn.textContent = "✓ Скопировано"; setTimeout(() => btn.textContent = o, 1400); } };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text, done));
+  else fallbackCopy(text, done);
+}
+function fallbackCopy(text, done) { const ta = h("textarea", {}); ta.value = text; document.body.append(ta); ta.select(); try { document.execCommand("copy"); } catch (e) {} ta.remove(); done(); }
+
+/* ========== озвучка (speech synthesis) ========== */
+let VOICE = null;
+function pickVoice() {
+  const vs = speechSynthesis.getVoices();
+  VOICE = vs.find(v => /en-US/i.test(v.lang) && /Samantha|Google US|Jenny|Aria|Allison|Ava/i.test(v.name))
+       || vs.find(v => /en-US/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null;
+}
+if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text, rate = 0.9) {
+  if (!("speechSynthesis" in window)) { alert("Браузер не умеет озвучивать текст. Откройте страницу в Chrome или Safari."); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; if (VOICE) u.voice = VOICE; u.rate = rate;
+  speechSynthesis.speak(u);
+}
+const sayBtn = (text, label = "🔊", rate = 0.9) => h("button", { type: "button", class: "say", title: "Послушать", onclick: e => { e.stopPropagation(); speak(text, rate); } }, label);
+
+/* ========== запись голоса ========== */
+function recorder(fileName = "voice-w6") {
+  const btn = h("button", { type: "button", class: "btn" }, "🎙 Записать");
+  const st = h("span", { class: "hint" }, "Запись остаётся только у вас на устройстве.");
+  const audio = h("audio", { controls: true, class: "hidden" });
+  const dl = h("a", { class: "btn ghost small hidden" }, "⬇ Скачать запись");
+  let mr = null, chunks = [], t0 = 0, iv = null;
+  btn.onclick = async () => {
+    if (mr && mr.state === "recording") { mr.stop(); return; }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      mr = new MediaRecorder(stream); chunks = [];
+      mr.ondataavailable = e => chunks.push(e.data);
+      mr.onstop = () => {
+        clearInterval(iv); stream.getTracks().forEach(t => t.stop());
+        const type = mr.mimeType || "audio/webm";
+        const url = URL.createObjectURL(new Blob(chunks, { type }));
+        audio.src = url; audio.classList.remove("hidden");
+        dl.href = url; dl.download = fileName + (type.includes("mp4") ? ".m4a" : ".webm"); dl.classList.remove("hidden");
+        btn.textContent = "🎙 Записать заново"; btn.classList.remove("recording");
+        st.textContent = "Послушайте себя. Всё хорошо? Отправьте голосовое в чат группы.";
+      };
+      mr.start(); t0 = Date.now(); btn.textContent = "⏹ Остановить"; btn.classList.add("recording");
+      iv = setInterval(() => st.textContent = "Идёт запись… " + Math.round((Date.now() - t0) / 1000) + " с", 400);
+    } catch (e) {
+      st.textContent = "Нет доступа к микрофону. Разрешите микрофон в браузере или запишите голосовое прямо в мессенджере.";
+    }
+  };
+  return h("div", { class: "rec" }, btn, st, audio, dl);
+}
+
+/* ========== типы заданий ========== */
+const T = {
+  match(t) {
+    const opts = shuffle(t.pairs.map(p => p[1]));
+    const rows = t.pairs.map(([en, ru]) => {
+      const sel = h("select", {}, h("option", { value: "" }, "— выберите —"), opts.map(o => h("option", { value: o }, o)));
+      return { en, ru, sel, row: h("div", { class: "row" }, sayBtn(en), h("span", { class: "w en" }, en), sel) };
+    });
+    return {
+      auto: true, el: h("div", { class: "list" }, rows.map(r => r.row)),
+      check() { let ok = 0; rows.forEach(r => { const g = r.sel.value === r.ru; mark(r.row, g); if (g) ok++; }); return { ok, total: rows.length, summary: rows.map(r => `${r.en}=${r.sel.value || "—"}${r.sel.value === r.ru ? "✓" : "✗"}`).join("; ") }; },
+      reveal() { rows.forEach(r => { r.sel.value = r.ru; mark(r.row, true); }); }
+    };
+  },
+
+  sort(t) {
+    let picked = null; const boxes = {}; const chips = [];
+    const unpick = () => { if (picked) picked.classList.remove("picked"); picked = null; };
+    const pool = h("div", { class: "pool", onclick: () => { if (picked) { pool.append(picked); unpick(); } } });
+    const wrap = h("div", { class: "buckets" }, t.buckets.map(b => {
+      const zone = h("div", { class: "zone" }); boxes[b] = zone;
+      return h("div", { class: "bucket", onclick: () => { if (picked) { zone.append(picked); unpick(); } } }, h("div", { class: "bh" }, b), zone);
+    }));
+    shuffle(t.items).forEach(([w, b]) => {
+      const c = h("button", { type: "button", class: "chip", onclick: e => { e.stopPropagation(); c.classList.remove("good", "bad"); if (picked === c) { unpick(); return; } unpick(); picked = c; c.classList.add("picked"); if (t.say) speak(w); } }, w);
+      c.dataset.b = b; chips.push(c); pool.append(c);
+    });
+    return {
+      auto: true,
+      el: h("div", {}, h("p", { class: "hint" }, "Нажмите на слово, потом на нужную коробку. Чтобы вернуть слово, нажмите на него и на пустое место в общем списке."), pool, wrap),
+      check() {
+        let ok = 0;
+        chips.forEach(c => { const where = Object.keys(boxes).find(k => boxes[k] === c.parentElement); const g = where === c.dataset.b; c.classList.remove("good", "bad"); c.classList.add(g ? "good" : "bad"); if (g) ok++; });
+        return { ok, total: chips.length, summary: Object.keys(boxes).map(k => k + ": " + [...boxes[k].children].map(c => c.textContent).join(", ")).join(" | ") };
+      },
+      reveal() { chips.forEach(c => { boxes[c.dataset.b].append(c); c.classList.remove("bad"); c.classList.add("good"); }); }
+    };
+  },
+
+  choice(t) {
+    const qs = t.qs.map((q, i) => {
+      const opts = q.keep || t.keep ? q.o : shuffle(q.o);
+      let chosen = new Set();
+      const btns = opts.map(o => h("button", { type: "button", class: "opt", onclick: () => {
+        if (q.multi) { chosen.has(o) ? chosen.delete(o) : chosen.add(o); } else chosen = new Set([o]);
+        btns.forEach((b, k) => b.classList.toggle("on", chosen.has(opts[k]))); row.classList.remove("good", "bad");
+      } }, o));
+      const fb = h("div", { class: "fb" });
+      const row = h("div", { class: "q" }, h("div", { class: "qt", html: `<b>${i + 1}.</b> ${q.q || ""}` }), q.say ? sayBtn(q.say) : null, h("div", { class: "opts" }, btns), fb);
+      return { q, row, fb, get: () => chosen, set(v) { chosen = new Set(v); btns.forEach((b, k) => b.classList.toggle("on", chosen.has(opts[k]))); } };
+    });
+    const right = q => [].concat(q.a);
+    return {
+      auto: true, el: h("div", { class: "qs" }, qs.map(x => x.row)),
+      check() {
+        let ok = 0;
+        qs.forEach(x => { const a = right(x.q), ch = x.get(); const g = ch.size === a.length && a.every(v => ch.has(v)); mark(x.row, g); if (g) ok++; x.fb.textContent = g ? (x.q.why ? "💡 " + x.q.why : "") : (ch.size ? "Попробуйте ещё раз" : "Выберите ответ"); });
+        return { ok, total: qs.length, summary: qs.map((x, i) => `${i + 1}) ${[...x.get()].join(" + ") || "—"}`).join("; ") };
+      },
+      reveal() { qs.forEach(x => { x.set(right(x.q)); mark(x.row, true); x.fb.textContent = x.q.why ? "💡 " + x.q.why : ""; }); }
+    };
+  },
+
+  gap(t) {
+    const items = t.items.map(it => {
+      const parts = it.s.split("___"); const o = it.o || t.o;
+      const inp = o ? h("select", {}, h("option", { value: "" }, "…"), o.map(v => h("option", { value: v }, v))) : h("input", { type: "text", autocomplete: "off", spellcheck: "false", autocapitalize: "off" });
+      inp.addEventListener("input", () => row.classList.remove("good", "bad"));
+      const row = h("div", { class: "q gapq" }, h("span", { class: "en" }, parts[0]), inp, h("span", { class: "en" }, parts[1] || ""), it.note ? h("span", { class: "note" }, it.note) : null);
+      return { it, inp, row };
+    });
+    const isOk = x => [].concat(x.it.a).some(a => norm(a) === norm(x.inp.value));
+    return {
+      auto: true, el: h("div", { class: "qs" }, t.bank ? h("div", { class: "bank" }, "Слова: " + t.bank.join(" · ")) : null, items.map(x => x.row)),
+      check() { let ok = 0; items.forEach(x => { const g = isOk(x); mark(x.row, g); if (g) ok++; }); return { ok, total: items.length, summary: items.map((x, i) => `${i + 1}) ${x.inp.value || "—"}${isOk(x) ? "✓" : "✗"}`).join("; ") }; },
+      reveal() { items.forEach(x => { x.inp.value = [].concat(x.it.a)[0]; mark(x.row, true); }); }
+    };
+  },
+
+  dict(t) {
+    const items = t.items.map((it, i) => {
+      const inp = h("input", { type: "text", autocomplete: "off", placeholder: "цифрами" });
+      const row = h("div", { class: "row" }, h("b", {}, (i + 1) + "."), sayBtn(it.say, "🔊", 0.85), sayBtn(it.say, "🐢", 0.6), inp);
+      return { it, inp, row };
+    });
+    const isOk = x => [].concat(x.it.a).some(a => alnum(a) === alnum(x.inp.value));
+    return {
+      auto: true, el: h("div", { class: "list" }, h("p", { class: "hint" }, "🔊 — обычная скорость, 🐢 — медленно. Пишите цифрами, пробелы и точки не важны."), items.map(x => x.row)),
+      check() { let ok = 0; items.forEach(x => { const g = isOk(x); mark(x.row, g); if (g) ok++; }); return { ok, total: items.length, summary: items.map((x, i) => `${i + 1}) ${x.inp.value || "—"}${isOk(x) ? "✓" : "✗"}`).join("; ") }; },
+      reveal() { items.forEach(x => { x.inp.value = [].concat(x.it.a)[0] + "  (" + x.it.say + ")"; mark(x.row, true); }); }
+    };
+  },
+
+  order(t) {
+    let cur = shuffle(t.items.map((s, i) => ({ s, i })));
+    if (cur.every((x, k) => x.i === k)) cur.reverse();
+    const list = h("ol", { class: "order" });
+    const draw = () => {
+      list.innerHTML = "";
+      cur.forEach((x, k) => list.append(h("li", { class: "ord" }, h("span", { class: "en" }, x.s), h("span", { class: "arrows" },
+        h("button", { type: "button", title: "Выше", onclick: () => { if (k > 0) { [cur[k - 1], cur[k]] = [cur[k], cur[k - 1]]; draw(); } } }, "↑"),
+        h("button", { type: "button", title: "Ниже", onclick: () => { if (k < cur.length - 1) { [cur[k + 1], cur[k]] = [cur[k], cur[k + 1]]; draw(); } } }, "↓")))));
+    };
+    draw();
+    return {
+      auto: true, el: h("div", {}, h("p", { class: "hint" }, "Двигайте строки стрелками ↑ ↓."), list),
+      check() { let ok = 0; [...list.children].forEach((li, k) => { const g = cur[k].i === k; mark(li, g); if (g) ok++; }); return { ok, total: cur.length, summary: "порядок: " + cur.map(x => x.i + 1).join("-") }; },
+      reveal() { cur.sort((a, b) => a.i - b.i); draw(); [...list.children].forEach(li => mark(li, true)); }
+    };
+  },
+
+  text(t) {
+    const key = "text:" + t.id;
+    const ta = h("textarea", { rows: t.rows || 8, placeholder: t.ph || "Пишите здесь…" }); ta.value = store.get(key, "");
+    const cnt = h("span", { class: "cnt" });
+    const upd = () => { const n = (ta.value.match(/[A-Za-zÀ-ÿ'’]+/g) || []).length; cnt.textContent = n + " слов" + (t.min ? ` · нужно ${t.min}–${t.max}` : ""); cnt.className = "cnt" + (t.min && n >= t.min && n <= t.max ? " okc" : ""); store.set(key, ta.value); };
+    ta.addEventListener("input", upd); upd();
+    const checks = (t.checklist || []).map(c => h("label", { class: "chk" }, h("input", { type: "checkbox" }), h("span", { html: c })));
+    return {
+      el: h("div", {}, ta, cnt, checks.length ? h("div", { class: "checklist" }, h("b", {}, "Чек-лист перед отправкой:"), checks) : null),
+      check() { const d = checks.filter(c => c.firstChild.checked).length; return { ok: null, total: null, summary: ta.value.trim() + (checks.length ? ` [чек-лист ${d}/${checks.length}]` : "") }; }
+    };
+  },
+
+  form(t) {
+    const key = "form:" + t.id; const saved = store.get(key, {});
+    const inputs = t.fields.map(f => { const i = h("input", { type: "text", placeholder: f.ph || "" }); i.value = saved[f.l] || ""; i.addEventListener("input", () => { saved[f.l] = i.value; store.set(key, saved); }); return { f, i, el: h("label", {}, f.l, i) }; });
+    return { el: h("div", { class: "form" }, inputs.map(x => x.el)), check() { return { ok: null, total: null, summary: inputs.map(x => `${x.f.l}: ${x.i.value || "—"}`).join("; ") }; } };
+  },
+
+  cando(t) {
+    const key = "cando:" + t.id; const saved = store.get(key, {});
+    const rows = t.items.map(s => {
+      const btns = [1, 2, 3].map(n => h("button", { type: "button", class: "opt" + (saved[s] === n ? " on" : ""), onclick: () => { saved[s] = n; store.set(key, saved); btns.forEach((b, k) => b.classList.toggle("on", k + 1 === n)); } }, String(n)));
+      return h("div", { class: "rate" }, h("span", { class: "en" }, s), h("div", { class: "opts" }, btns));
+    });
+    return { el: h("div", { class: "list" }, h("p", { class: "hint" }, "1 — пока трудно · 2 — с подсказкой · 3 — уверенно"), rows), check() { return { ok: null, total: null, summary: t.items.map(s => `${s} — ${saved[s] || "—"}`).join("; ") }; } };
+  },
+
+  say(t) {
+    const body = h("table", { class: "t" }, h("tr", {}, h("th", {}, ""), h("th", {}, "Слово"), h("th", {}, "Звучит"), h("th", {}, "Ловушка")),
+      t.items.map(([w, ipa, trap]) => h("tr", {}, h("td", { style: "white-space:nowrap" }, sayBtn(w), " ", sayBtn(w, "🐢", 0.55)), h("td", { class: "en" }, w), h("td", {}, ipa), h("td", {}, trap))));
+    return { el: h("div", {}, h("p", { class: "hint" }, "🔊 — обычная скорость, 🐢 — медленно. Повторите каждое слово 3 раза."), h("div", { style: "overflow-x:auto" }, body), t.rec ? recorder("words-w6") : null), check() { return { ok: null, total: null, summary: "прослушано и повторено" }; } };
+  },
+
+  pairs(t) {
+    let round = 0, score = 0, target = null, locked = false; const total = t.rounds || 6;
+    const info = h("div", { class: "big" }, "Нажмите «Начать игру»");
+    const btns = h("div", { class: "opts" }); const fb = h("div", { class: "fb" });
+    const next = () => {
+      if (round >= total) { info.textContent = `Готово: ${score} из ${total} ${score >= total - 1 ? "🎉" : ""}`; btns.innerHTML = ""; return; }
+      const p = t.pairs[Math.floor(Math.random() * t.pairs.length)];
+      target = p[Math.random() < 0.5 ? 0 : 1]; round++; locked = false;
+      info.textContent = `Раунд ${round} из ${total}: какое слово вы слышите?`; btns.innerHTML = "";
+      shuffle(p).forEach(w => btns.append(h("button", { type: "button", class: "opt", onclick: () => {
+        if (locked) return; locked = true; const g = w === target; if (g) score++;
+        fb.textContent = g ? "✓ Верно!" : `✗ Это было «${target}»`; setTimeout(next, 1000);
+      } }, w)));
+      setTimeout(() => speak(target, 0.8), 250);
+    };
+    return {
+      el: h("div", {}, h("p", { class: "hint" }, "1) Послушайте пары и повторите. 2) Играйте: компьютер говорит одно слово, вы выбираете, какое."),
+        h("div", { class: "pairs" }, t.pairs.map(([a, b]) => h("div", { class: "pair" }, sayBtn(a, "🔊", 0.8), h("span", { class: "en" }, a), h("span", { class: "vs" }, "vs"), sayBtn(b, "🔊", 0.8), h("span", { class: "en" }, b)))),
+        h("div", { class: "game" }, info, h("div", { class: "opts" },
+          h("button", { type: "button", class: "btn", onclick: () => { round = 0; score = 0; fb.textContent = ""; next(); } }, "▶ Начать игру"),
+          h("button", { type: "button", class: "btn ghost", onclick: () => target && speak(target, 0.8) }, "🔁 Ещё раз")), btns, fb)),
+      check() { return { ok: score, total: round || null, summary: `игра: ${score}/${round}` }; }
+    };
+  },
+
+  shadow(t) {
+    const list = h("div", { class: "list" }, t.items.map((s, i) => h("div", { class: "row" }, h("b", {}, (i + 1) + "."), sayBtn(s), sayBtn(s, "🐢", 0.6), h("span", { class: "en", style: "font-size:18px" }, s))));
+    let k = 0; const box = h("div", { class: "chain en" }, "…");
+    const chain = h("div", { class: "game" }, h("b", {}, "Back-chaining: строим длинную фразу с конца"),
+      box, h("div", { class: "opts" },
+        h("button", { type: "button", class: "btn", onclick: () => { if (k >= t.chain.length) k = 0; box.textContent = t.chain[k]; speak(t.chain[k], 0.8); k++; } }, "➕ Следующий кусок"),
+        h("button", { type: "button", class: "btn ghost", onclick: () => { k = 0; box.textContent = "…"; } }, "↺ Сначала")));
+    return { el: h("div", {}, h("p", { class: "hint" }, "Три круга: 1) послушайте; 2) повторите после паузы; 3) говорите одновременно с голосом."), list, chain, recorder("shadowing-w6")), check() { return { ok: null, total: null, summary: "shadowing выполнен" }; } };
+  },
+
+  voice(t) {
+    const checks = t.checklist.map(c => h("label", { class: "chk" }, h("input", { type: "checkbox" }), h("span", { html: c })));
+    const sent = h("label", { class: "chk", style: "margin-top:8px;font-weight:600" }, h("input", { type: "checkbox" }), h("span", {}, "Я отправила голосовое в чат группы"));
+    return {
+      el: h("div", {}, h("div", { class: "card" }, h("h4", {}, "Образец ", sayBtn(t.sample, "🔊", 0.85)), h("p", { class: "en" }, t.sample)), recorder("sick-message-w6"), h("div", { class: "checklist" }, h("b", {}, "Чек-лист:"), checks), sent),
+      check() { return { ok: null, total: null, summary: `чек-лист ${checks.filter(c => c.firstChild.checked).length}/${checks.length}; голосовое в чате: ${sent.firstChild.checked ? "да" : "нет"}` }; }
+    };
+  },
+
+  info(t) { return { el: h("div", { html: t.html }), check() { return { ok: null, total: null, summary: "просмотрено" }; } }; },
+
+  selfcheck(t) {
+    const cb = h("label", { class: "chk" }, h("input", { type: "checkbox" }), h("span", {}, "Сделала в учебнике"));
+    return { el: h("div", {}, t.html ? h("div", { html: t.html }) : null, cb), check() { return { ok: null, total: null, summary: cb.firstChild.checked ? "сделано в учебнике" : "не отмечено" }; } };
+  }
+};
+
+const VIDEO = (cc) => `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${SETTINGS.videoId}?rel=0${cc ? "&cc_load_policy=1" : ""}" title="VOA Let's Learn English Lesson 27" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+<p class="hint">Не открывается? <a href="https://www.youtube.com/watch?v=${SETTINGS.videoId}" target="_blank" rel="noopener">Смотреть на YouTube ↗</a> · <a href="${SETTINGS.voaPage}" target="_blank" rel="noopener">Страница VOA: текст и MP3 ↗</a></p>`;
+
+/* =========================================================
+   СОДЕРЖАНИЕ НЕДЕЛИ
+   ========================================================= */
+const STEPS = [
+{
+  id: "mon", n: 1, label: "Шаг 1 · Знакомство", title: "Знакомство", sub: "слова и видео", skill: "Лексика + аудирование", time: "45 мин", deadline: "лучше до вторника",
+  goal: "Узнать слова недели, начать их употреблять и понять живой диалог Анны с врачом.",
+  out: "Вы знаете 18 слов недели, ставите их с глаголами take / have / go to / make и понимаете 6 вопросов и советов врача. В четверг это всё пригодится.",
+  teacher: `<p><b>На занятии · 30 мин</b></p><table class="t"><tr><th>Мин</th><th>Активность</th><th>Как провести</th></tr>
+<tr><td>3</td><td>Lead-in: эмодзи</td><td>🤒 🤕 🤧 🦷 🥱 на экране. 🗣 <i>Which one are you today? Which one are you in December?</i> 👂 <i>I'm 🥱. I'm tired.</i> Ошибки не исправляем.</td></tr>
+<tr><td>5</td><td>Word Sort на скорость (1.2)</td><td>Делите экран: Tatiana — Symptoms и Body, Faina — Pharmacy и Clinic. Говорят вслух, вы перетаскиваете. ICQ: <i>Do you write or say? — Say.</i></td></tr>
+<tr><td>4</td><td>Odd one out с объяснением (1.3)</td><td>🗣 <i>Why?</i> Опора: <i>X is a person / a medicine / a symptom / a part of the body.</i></td></tr>
+<tr><td>3</td><td>Collocation ping-pong (1.4)</td><td>Вы: <i>an appointment!</i> — студентка: <i>make an appointment!</i> Быстро, по очереди.</td></tr>
+<tr><td>8</td><td>Predict → Watch 1 → Watch 2</td><td>False исправляют полным предложением: <i>She had the flu.</i></td></tr>
+<tr><td>4</td><td>Personalise</td><td><i>When do you take an aspirin? When do you go to the dentist? What do you do when you have a cold?</i></td></tr>
+<tr><td>3</td><td>Wrap-up</td><td>3 новых слова + 1 фраза врача от каждой.</td></tr></table>
+<p>CCQ <i>sore throat</i>: <i>Is it in your head? — No. Does it hurt when you eat? — Yes.</i></p>`,
+  tasks: [
+    { id: "1.1", title: "Match it", min: 5, type: "match", instr: "Соедините слово с переводом. Нажмите 🔊, чтобы послушать слово.",
+      pairs: [["headache","головная боль"],["toothache","зубная боль"],["sore throat","боль в горле"],["cough","кашель"],["fever","температура, жар"],["cold","простуда"],["flu","грипп"],["stomachache","боль в животе"],["dentist","стоматолог"],["aspirin","аспирин"],["appointment","запись на приём"],["prescription","рецепт"],["insurance","страховка"]] },
+    { id: "1.2", title: "Word Sort: 4 коробки", min: 5, tag: "new", type: "sort", say: true, instr: "Разложите слова по 4 группам.",
+      buckets: ["Symptoms","Body","Pharmacy","Clinic & insurance"],
+      items: [["headache","Symptoms"],["cough","Symptoms"],["fever","Symptoms"],["sore throat","Symptoms"],["back","Body"],["stomach","Body"],["throat","Body"],["head","Body"],["prescription","Pharmacy"],["aspirin","Pharmacy"],["medicine","Pharmacy"],["pharmacy","Pharmacy"],["appointment","Clinic & insurance"],["insurance","Clinic & insurance"],["doctor","Clinic & insurance"],["covered","Clinic & insurance"]],
+      key: "Ловушка: <i>throat</i> — часть тела, а <i>sore throat</i> — симптом." },
+    { id: "1.3", title: "Odd one out", min: 4, tag: "new", type: "choice", instr: "Какое слово лишнее? Выберите и подумайте почему.",
+      qs: [
+        { q: "Найдите лишнее", o: ["headache","toothache","stomachache","dentist"], a: "dentist", why: "dentist — это человек, а не боль.", keep: true },
+        { q: "Найдите лишнее", o: ["cough","cold","flu","aspirin"], a: "aspirin", why: "aspirin — лекарство, а не болезнь.", keep: true },
+        { q: "Найдите лишнее", o: ["pharmacy","prescription","medicine","fever"], a: "fever", why: "fever — симптом.", keep: true },
+        { q: "Найдите лишнее", o: ["back","head","throat","appointment"], a: "appointment", why: "appointment — не часть тела.", keep: true },
+        { q: "Найдите лишнее", o: ["once","twice","three times","covered"], a: "covered", why: "covered — про страховку, а не про «сколько раз».", keep: true }
+      ] },
+    { id: "1.4", title: "Collocations: take / have / go to / make", min: 4, tag: "new", type: "choice", keep: true, instr: "Какой глагол подходит?",
+      qs: [["an aspirin","take"],["a cold","have"],["the dentist","go to"],["an appointment","make"],["medicine","take"],["a headache","have"],["the pharmacy","go to"],["a phone call","make"]]
+        .map(([n, a]) => ({ q: `<i>___ ${n}</i>`, o: ["take","have","go to","make"], a })),
+      key: "Запомните: <i>make an appointment</i> (не <i>do</i>). Лекарство мы <i>take</i>, а не <i>drink</i> — даже сироп." },
+    { id: "1.5", title: "Key words: три модели", min: 7, type: "gap", instr: "Посмотрите на модели: <i>I have a headache. · My back hurts. · I feel tired.</i> Выберите <b>have a</b>, <b>hurts</b> или <b>feel</b>.",
+      o: ["have a","hurts","feel"],
+      items: [{ s: "I ___ cough.", a: "have a" },{ s: "My head ___.", a: "hurts" },{ s: "I don't ___ well.", a: "feel" },{ s: "I ___ sore throat.", a: "have a" },{ s: "My stomach ___.", a: "hurts" },{ s: "I ___ terrible today.", a: "feel" }],
+      key: "После <b>have</b> — «a + болезнь», после <b>feel</b> — как вы себя чувствуете, <b>hurts</b> — после части тела. В учебнике будет <i>I've got a headache</i>: это то же самое, британский вариант." },
+    { id: "1.6", title: "Predict: о чём видео?", min: 2, tag: "new", type: "choice", instr: "Видео называется «I Can't Come In» («Я не приду»). Кому звонит Анна? Выберите <b>2</b> варианта. Сначала угадайте, потом проверите в видео.",
+      qs: [{ q: "Кому звонит Анна?", o: ["her boss","her mother","a doctor","a bank"], a: ["her boss","a doctor"], multi: true, keep: true, why: "Проверьте себя в Watch 1!" }] },
+    { id: "1.7", title: "Watch 1: общий смысл", min: 6, type: "choice", pre: VIDEO(false) + `<p class="hint">Смотрите целиком <b>без субтитров</b>.</p>`, instr: "Посмотрите видео и ответьте на 3 вопроса.",
+      qs: [
+        { q: "Кому Анна звонит сначала?", o: ["начальнице, Ms. Weaver","маме","врачу"], a: "начальнице, Ms. Weaver" },
+        { q: "Кому потом?", o: ["врачу, Dr. Bennett","в банк","подруге"], a: "врачу, Dr. Bennett" },
+        { q: "Какие у неё симптомы?", o: ["sore throat, cough, fever","headache, stomachache","toothache, back pain"], a: "sore throat, cough, fever" }
+      ] },
+    { id: "1.8", title: "Watch 2: верно или неверно?", min: 5, type: "choice", keep: true, instr: "Посмотрите ещё раз. True или False?",
+      qs: [
+        { q: "Yesterday Anna felt fine.", o: ["True","False"], a: "True" },
+        { q: "Ms. Weaver had a cold last week.", o: ["True","False"], a: "False", why: "She had the flu." },
+        { q: "The thermometer says 125 because it was in a cup of coffee.", o: ["True","False"], a: "True" },
+        { q: "100.5 degrees is very high.", o: ["True","False"], a: "False", why: "«Not too high»." },
+        { q: "Anna can go to work tomorrow.", o: ["True","False"], a: "False", why: "Not for a couple of days." }
+      ] },
+    { id: "1.9", title: "Watch 3: что говорит врач", min: 6, type: "gap", instr: "Включите звонок врачу <b>с субтитрами</b> (кнопка CC в видео выше). Допишите по одному слову.",
+      items: [{ s: "Let me ask you a couple of ___.", a: "questions" },{ s: "Do you have a sore ___?", a: "throat" },{ s: "When did you start ___ sick?", a: "feeling" },{ s: "Drink lots of ___.", a: "water" },{ s: "Rest in ___ and get lots of sleep.", a: "bed" },{ s: "Don't go to ___ for a couple of days.", a: "work" }] },
+    { id: "1.10", title: "USA → Europe", min: 4, type: "choice", instr: "В видео — жизнь в США. А как в Европе?",
+      qs: [
+        { q: "100.5 °F по Цельсию — это примерно…", o: ["38 °C","40 °C","36.6 °C"], a: "38 °C" },
+        { q: "Экстренный номер в Европе", o: ["112","911","03"], a: "112" },
+        { q: "В Португалии при обычной болезни сначала…", o: ["Centro de Saúde или линия SNS 24","сразу в больницу","911"], a: "Centro de Saúde или линия SNS 24" }
+      ] },
+    { id: "1.11", title: "Учебник: Vocabulary in Use, Unit 6, с. 18–19", min: 5, tag: "book", type: "selfcheck",
+      instr: "Прочитайте разделы A и B на с. 18. Сделайте упражнения 6.1 и 6.2 на с. 19. Потом проверьте себя по ключу.",
+      html: `<p class="hint">Учебник британский: <i>I've got = I have</i>, оба варианта верны. В 6.1 п. 2 <i>I feel sick</i> по-британски значит «меня тошнит».</p>`,
+      key: `<b>6.1</b> 1 Very well, thanks. · 2 No, I feel sick. · 3 I feel ill. / I don't feel very well. · 4 I've got toothache. / I have a toothache. · 5 Have you got a cold?<br><b>6.2</b> a headache — take an aspirin · toothache — go to the dentist · a heart attack — go to hospital · a cold — go to bed with a hot drink` }
+  ]
+},
+{
+  id: "tue", n: 2, label: "Шаг 2 · Первый визит", title: "Первый визит", sub: "аптека, страховка, цифры", skill: "Чтение + цифры и вежливые вопросы", time: "45 мин", deadline: "лучше до вторника",
+  goal: "Понять, как устроена медицина в Португалии и что покрывает страховка, прочитать инструкцию к лекарству и вежливо попросить его в аптеке.",
+  out: "Вы уверенно говорите цифры, понимаете полис и задаёте вежливые вопросы. Это нужно для четверга: выбор клиники и звонок.",
+  teacher: `<p><b>На занятии · 30 мин</b></p><table class="t"><tr><th>Мин</th><th>Активность</th><th>Как провести</th></tr>
+<tr><td>5</td><td>Numbers Race (2.4)</td><td>Вы диктуете цифры, студентки пишут в чат Zoom — кто быстрее. Потом каждая диктует соседке 3 своих: телефон, температуру, цену.</td></tr>
+<tr><td>8</td><td>Jigsaw reading (2.1 + 2.2)</td><td>Tatiana читает текст 2.1, Faina — полис 2.2 (по ссылке на шаг, каждая открывает своё). 3 минуты, потом задают друг другу вопросы: <i>What number can Anna call at night? Is the dentist covered?</i></td></tr>
+<tr><td>6</td><td>Covered or not? обсуждение</td><td>Полным ответом: <i>It isn't covered. She pays €20.</i> + 2 ситуации из жизни: <i>glasses? a massage?</i> → <i>I don't know. I need to ask.</i></td></tr>
+<tr><td>5</td><td>Pharmacist explains (2.6)</td><td>Одна объясняет этикетку, другая переспрашивает: <i>How often? Could you repeat that?</i> Вторая этикетка: <i>Painaway: 1 tablet every 8 hours, before meals, max 3 a day.</i></td></tr>
+<tr><td>3</td><td>Make it polite chain (2.7)</td><td>Вы — грубая фраза, они — вежливая. Интонация вверх.</td></tr>
+<tr><td>3</td><td>Reception по ролям (2.9)</td><td>Сначала порядок, потом читают по ролям, затем — по памяти.</td></tr></table>
+<p>CCQ <i>covered</i>: <i>It's covered — do you pay? — No, or only a little. Who pays? — The insurance.</i></p>`,
+  tasks: [
+    { id: "2.1", title: "Чтение: Health in Portugal", min: 10, type: "choice", instr: "Прочитайте текст и ответьте на 5 вопросов. Незнакомые слова можно пропускать.",
+      pre: `<div class="card en">Anna lives in Lisbon now. In Portugal, there is a public health service — the SNS. Anna goes to her local health centre (Centro de Saúde) with her passport and residence papers. She gets a user number — <b>número de utente</b>. When Anna feels sick at night, she can call <b>SNS 24 (808 24 24 24)</b> and talk to a nurse. In an emergency, she calls <b>112</b>. For small problems, she goes to a pharmacy — look for a green cross. Pharmacists in Portugal often give good advice. Anna also has private insurance from her company, so she can see a private doctor quickly.</div>`,
+      qs: [
+        { q: "What is the SNS?", o: ["the public health service","a private clinic","a pharmacy"], a: "the public health service" },
+        { q: "What does Anna get at the health centre?", o: ["a user number (número de utente)","a prescription","insurance"], a: "a user number (número de utente)" },
+        { q: "What number can she call at night?", o: ["808 24 24 24","112","911"], a: "808 24 24 24" },
+        { q: "What is the emergency number?", o: ["112","808 24 24 24","24 24"], a: "112" },
+        { q: "Why can she see a private doctor quickly?", o: ["She has private insurance from her company.","She speaks Portuguese.","She lives near the hospital."], a: "She has private insurance from her company." }
+      ] },
+    { id: "2.2", title: "Covered or not? Страховой полис Анны", min: 8, tag: "new", type: "choice", instr: "Прочитайте, что покрывает страховка Анны. Ответьте: covered или нет и сколько платит Анна.",
+      pre: `<div class="card"><h4>SaúdeMais Basic — your insurance</h4>✔ Family doctor (GP): you pay €15<br>✔ Specialist: you pay €25<br>✔ Emergency at the hospital: 100% covered<br>✔ Medicine with a prescription: 50% covered<br>✘ Medicine without a prescription: not covered<br>✘ Dentist: only one check-up a year is covered</div>
+<p class="hint">Готовые фразы: <i>Is it covered? — Yes, it's covered. / No, it isn't covered. · How much do I pay?</i></p>`,
+      qs: [
+        { q: "Anna has a cold and sees a GP. How much does she pay?", o: ["€15","€25","nothing"], a: "€15" },
+        { q: "She buys an aspirin without a prescription. Is it covered?", o: ["Yes, it's covered.","No, it isn't covered."], a: "No, it isn't covered.", keep: true },
+        { q: "The doctor gives her a prescription. The medicine is €20. How much does she pay?", o: ["€10","€20","€0"], a: "€10", why: "50% covered." },
+        { q: "She has a toothache and needs treatment. Is it covered?", o: ["No, only one check-up a year.","Yes, 100%."], a: "No, only one check-up a year.", keep: true },
+        { q: "At night she goes to the hospital emergency. How much does she pay?", o: ["nothing","€15","€25"], a: "nothing", why: "Emergency is 100% covered." }
+      ] },
+    { id: "2.3", title: "Цифры здоровья", min: 6, type: "choice", instr: "Как это сказать? Выберите вариант, потом нажмите 🔊 и повторите вслух.",
+      qs: [
+        { q: "<b>38.5 °C</b>", o: ["thirty-eight point five degrees","thirty-eight and five degrees","three eight five degrees"], a: "thirty-eight point five degrees", say: "thirty-eight point five degrees" },
+        { q: "<b>808 24 24 24</b>", o: ["eight-oh-eight, two-four, two-four, two-four","eight hundred eight, twenty-four…"], a: "eight-oh-eight, two-four, two-four, two-four", say: "eight oh eight, two four, two four, two four" },
+        { q: "<b>€6.40</b>", o: ["six euros forty","six point forty euros","sixty-four euros"], a: "six euros forty", say: "six euros forty" },
+        { q: "<b>18:30</b>", o: ["six thirty in the evening","eighteen and thirty","half to seven"], a: "six thirty in the evening", say: "six thirty in the evening" },
+        { q: "<b>SM-4471-208</b>", o: ["S-M, four-four-seven-one, two-oh-eight","S-M, four thousand…"], a: "S-M, four-four-seven-one, two-oh-eight", say: "S M, four four seven one, two oh eight" },
+        { q: "<b>50%</b>", o: ["fifty percent","fifteen percent"], a: "fifty percent", say: "fifty percent" }
+      ],
+      key: "Телефоны и номера страховки читаем по одной цифре, 0 — «oh». Номер SM-4471-208 понадобится в четверг." },
+    { id: "2.4", title: "Numbers Race: диктант цифр", min: 4, tag: "new", type: "dict", instr: "Послушайте и запишите цифрами.",
+      items: [
+        { say: "thirty-nine point two degrees", a: "39.2" },
+        { say: "eight oh eight, two four, two four, two four", a: "808 24 24 24" },
+        { say: "one one two", a: "112" },
+        { say: "twelve euros fifty", a: "12.50" },
+        { say: "seven fifteen in the morning", a: "7:15" },
+        { say: "S M, four four seven one, two oh eight", a: "SM-4471-208" }
+      ] },
+    { id: "2.5", title: "Инструкция к лекарству: слова", min: 3, type: "match", instr: "Соедините фразу с переводом.",
+      pairs: [["once a day","раз в день"],["twice a day","два раза в день"],["three times a day","три раза в день"],["every 8 hours","каждые 8 часов"],["before meals","до еды"],["after meals","после еды"]] },
+    { id: "2.6", title: "Инструкция к лекарству: этикетка", min: 4, type: "choice", instr: "Прочитайте этикетку и ответьте на вопросы.",
+      pre: `<div class="card"><h4>TosseStop syrup <span class="hint">(вымышленное лекарство)</span></h4><span class="en">For coughs. Adults: 10 ml three times a day, after meals. Do not take for more than 5 days. Keep away from children.</span></div>`,
+      qs: [
+        { q: "What is it for?", o: ["a cough","a headache","a fever"], a: "a cough" },
+        { q: "How much at one time?", o: ["10 ml","5 ml","3 ml"], a: "10 ml" },
+        { q: "How often?", o: ["three times a day","once a day","every 5 hours"], a: "three times a day" },
+        { q: "Before or after meals?", o: ["after","before"], a: "after", keep: true },
+        { q: "Can you take it for two weeks?", o: ["No, max 5 days.","Yes."], a: "No, max 5 days.", keep: true }
+      ] },
+    { id: "2.7", title: "Make it polite", min: 4, type: "choice", instr: "Эти фразы звучат грубо. Выберите вежливый вариант (фразы из W5).",
+      qs: [
+        { q: "<i>Give me something for a cough.</i>", o: ["Can I have something for a cough, please?","Give me something for a cough, please.","I want something for a cough."], a: "Can I have something for a cough, please?" },
+        { q: "<i>I want medicine for a headache.</i>", o: ["I'd like something for a headache, please.","Medicine. Headache.","You give me medicine."], a: "I'd like something for a headache, please." },
+        { q: "<i>Prescription?</i>", o: ["Do I need a prescription?","Prescription need?","I need prescription?"], a: "Do I need a prescription?" },
+        { q: "<i>Price?</i>", o: ["How much is it?","How many is it?","What price?"], a: "How much is it?" },
+        { q: "<i>Write it.</i>", o: ["Could you write it down, please?","Write it, please!","You write it."], a: "Could you write it down, please?" }
+      ] },
+    { id: "2.8", title: "Диалог в аптеке", min: 4, type: "gap", instr: "Вставьте слова в диалог.",
+      o: ["sore throat","fever","twice","prescription","much"],
+      items: [
+        { s: "A: Hi. Can I have something for a ___?", a: "sore throat" },
+        { s: "P: Sure. Do you have a ___?", a: "fever" },
+        { s: "P: Take these. Two tablets ___ a day, after meals.", a: "twice" },
+        { s: "A: Do I need a ___? — P: No, you don't.", a: "prescription" },
+        { s: "A: How ___ is it? — P: Six euros forty.", a: "much" }
+      ] },
+    { id: "2.9", title: "На ресепшене клиники: по порядку", min: 4, tag: "new", type: "order", instr: "Анна пришла на приём. Расставьте реплики по порядку.",
+      items: ["Receptionist: Good morning. Can I help you?","Anna: Hi. I have an appointment with Dr. Silva at 10:30.","Receptionist: What's your name, please?","Anna: Anna Petrova.","Receptionist: Do you have your insurance card?","Anna: Yes, here you are.","Receptionist: Thank you. Please take a seat."],
+      key: "Полезно: <i>I have an appointment with… at…</i> · <i>Here you are.</i> — когда что-то даёте." },
+    { id: "2.10", title: "Extra по желанию: учебник 6.3", min: 5, tag: "book", type: "selfcheck", instr: "Хотите больше слов? Прочитайте разделы C–E на с. 18 и сделайте 6.3. Эти слова нужно только понимать.",
+      key: "1 malaria · 2 cholera · 3 asthma · 4 hay fever · 5 cancer / a heart attack" }
+  ]
+},
+{
+  id: "wed", n: 3, label: "Шаг 3 · Тренировка голоса", title: "Тренировка голоса", sub: "звуки, shadowing, голосовое", skill: "Произношение + монолог", time: "30 мин", deadline: "голосовое до " + SETTINGS.voiceDeadline,
+  goal: "Поставить трудные звуки и ударение, «присвоить» фразы недели и записать первое сообщение о болезни.",
+  out: "Вы без подготовки говорите 30 секунд о своих симптомах и произносите /θ/ в throat. В четверг язык уже готов — только применять.",
+  teacher: `<p><b>На занятии · 30 мин</b></p><table class="t"><tr><th>Мин</th><th>Активность</th><th>Как провести</th></tr>
+<tr><td>4</td><td>Минимальные пары: 1 или 2? (3.2)</td><td>Вы говорите слово, студентки показывают в камеру 1 или 2 пальца. Потом говорит студентка. ICQ: <i>Do you say or show? — Show.</i></td></tr>
+<tr><td>4</td><td>Ударение хлопками (3.3)</td><td>Вы хлопаете ритм, они называют слово. Потом наоборот.</td></tr>
+<tr><td>5</td><td>Back-chaining (3.4)</td><td><i>Don't go to work for a couple of days. · When did you start feeling sick? · I'd like to make an appointment, please.</i></td></tr>
+<tr><td>5</td><td>Shadowing с VOA</td><td>Скорость 0.75 в YouTube. Tatiana — Анна, Faina — Dr. Bennett, потом меняются.</td></tr>
+<tr><td>6</td><td>Исчезающий диалог</td><td>Диалог из 2.8 на экране; после каждого круга стираете 4–5 слов, в конце — по памяти.</td></tr>
+<tr><td>6</td><td>Голосовое вживую (3.5)</td><td>2 мин подготовки, 30 с речи. Соседка отмечает чек-лист и называет 1 сильную сторону, вы — 1 исправление.</td></tr></table>
+<p>Ответ на голосовые: 1 похвала + 1 исправление. 2 типичные ошибки — на Mistake Wall четверга. <i>I've got a… / I've got toothache</i> ошибкой не считаем.</p>`,
+  tasks: [
+    { id: "3.1", title: "Трудные слова", min: 5, type: "say", instr: "Послушайте и повторите каждое слово 3 раза.",
+      items: [
+        ["sore throat","/sɔːr θroʊt/","θ: кончик языка между зубами — не «срот» и не «фроут»"],
+        ["cough","/kɔːf/","gh = f, не «коуф»"],
+        ["headache","/ˈhɛdeɪk/","ch = k"],
+        ["stomachache","/ˈstʌməkeɪk/","ch = k"],
+        ["toothache","/ˈtuːθeɪk/","ch = k и снова θ"],
+        ["asthma","/ˈæzmə/","th не произносится: «эзма»"],
+        ["medicine","/ˈmɛdəsən/","ударение на 1-й слог"],
+        ["appointment","/əˈpɔɪntmənt/","ударение на 2-й слог"],
+        ["a couple of","/ə ˈkʌpəl əv/","слитно, как одно слово"]
+      ] },
+    { id: "3.2", title: "Минимальные пары: /θ/ или /s/, /f/?", min: 4, tag: "new", type: "pairs", rounds: 8,
+      instr: "«Three tablets» со звуком /f/ превращается в «free tablets» — «бесплатные таблетки». Тренируем /θ/.",
+      pairs: [["three","free"],["think","sink"],["mouth","mouse"],["thank","sank"],["path","pass"]] },
+    { id: "3.3", title: "Ударение: разложите слова", min: 4, tag: "new", type: "sort", say: true,
+      instr: "Нажмите на слово — вы его услышите. Разложите по ритму: <b>Oo</b> · <b>Ooo</b> · <b>oOo</b> (большая O — ударный слог).",
+      buckets: ["Oo","Ooo","oOo"],
+      items: [["headache","Oo"],["doctor","Oo"],["fever","Oo"],["dentist","Oo"],["medicine","Ooo"],["pharmacy","Ooo"],["stomachache","Ooo"],["appointment","oOo"],["prescription","oOo"],["insurance","oOo"]],
+      key: "<i>insurance</i>: в американском /ɪnˈʃʊrəns/, ударение на второй слог." },
+    { id: "3.4", title: "Shadowing: 6 фраз", min: 7, type: "shadow", instr: "Повторяйте за голосом. Можно записать себя и сравнить.",
+      items: ["I don't feel well.","I think I'm sick.","I have a sore throat.","I have a cough.","When did you start feeling sick?","Don't go to work for a couple of days."],
+      chain: ["days","couple of days","a couple of days","for a couple of days","go to work for a couple of days","Don't go to work for a couple of days."] },
+    { id: "3.5", title: "Голосовое руководителю", min: 10, type: "voice",
+      instr: "Запишите голосовое на 30–40 секунд вашему руководителю: вы заболели и сегодня не выйдете. Послушайте себя, отметьте чек-лист и отправьте в чат группы до " + SETTINGS.voiceDeadline + ". Tatiana — финансовому директору, Faina — HR-руководителю или команде.",
+      sample: "Hi Maria, it's Tatiana. I'm sorry, I can't come in today. I don't feel well. I have a fever and a sore throat. It started last night. I'd like to see a doctor this morning. I can check my email in the afternoon. Thank you!",
+      checklist: ["приветствие и имя","<i>I can't come in today</i>","2 симптома: <i>have a / hurts / feel</i>","<i>It started…</i>","что вы будете делать","звук <i>th</i> в <i>throat</i>"] }
+  ]
+},
+{ id: "thu", n: 4, label: "Шаг 4 · Живая практика", title: "Живая практика", sub: SETTINGS.lessonDate + ", " + SETTINGS.lessonTime, skill: "Устное общение", time: "90 мин", deadline: "урок в Zoom", tasks: [] },
+{
+  id: "fri", n: 5, label: "Шаг 5 · Письмо и итоги", title: "Письмо и итоги", sub: "письмо, тест, самооценка", skill: "Письмо + самооценка", time: "40 мин", deadline: "до " + SETTINGS.writingDeadline,
+  goal: "Перенести устную модель в письмо, почувствовать вежливый деловой тон и проверить, что осталось после недели.",
+  out: "Письмо, мини-тест и самооценка — это ваши данные о прогрессе. Next week — Anna's new job!",
+  teacher: `<p><b>На занятии · 30 мин</b></p><table class="t"><tr><th>Мин</th><th>Активность</th><th>Как провести</th></tr>
+<tr><td>3</td><td>Слишком грубо? (5.1)</td><td>Голосуют пальцами 1/2. 🗣 <i>Why is B better?</i> 👂 <i>It's polite. There's "please" / "sorry".</i></td></tr>
+<tr><td>5</td><td>Письмо-пазл (5.2)</td><td>Собирают вдвоём на экране, называют части 1–4.</td></tr>
+<tr><td>8</td><td>Пишем (5.4)</td><td>Таймер 8 мин. Вы ничего не исправляете, только ставите ✓ у удачных фраз.</td></tr>
+<tr><td>5</td><td>Взаимная проверка</td><td>Меняются письмами, проверяют по чек-листу, отвечают как руководитель: <i>I'm sorry to hear that. Feel better soon!</i></td></tr>
+<tr><td>5</td><td>Коды</td><td>A — артикль, V — глагол, WO — порядок слов. Студентка исправляет сама.</td></tr>
+<tr><td>4</td><td>Мини-тест устно + can-do</td><td>5 вопросов из 5.6; каждая называет пункт на 3 и пункт на 1.</td></tr></table>`,
+  tasks: [
+    { id: "5.1", title: "Слишком грубо?", min: 3, tag: "new", type: "choice", keep: true, instr: "Какой вариант лучше для письма руководителю?",
+      qs: [
+        { q: "Приветствие", o: ["Hey!","Hi Paulo,"], a: "Hi Paulo," },
+        { q: "Главная новость", o: ["I'm sick. Not coming.","I'm sorry, but I can't come to work today."], a: "I'm sorry, but I can't come to work today." },
+        { q: "Просьба", o: ["Tell the team.","Could you tell the team, please?"], a: "Could you tell the team, please?" },
+        { q: "Конец", o: ["Bye.","Best, Faina"], a: "Best, Faina" }
+      ], key: "В письме руководителю нужны имя, sorry, вежливая просьба и подпись." },
+    { id: "5.2", title: "Письмо-пазл", min: 5, type: "order", instr: "Соберите письмо Faina в правильном порядке.",
+      items: ["Subject: Sick today","Hi Paulo,","I'm sorry, but I can't come to work today. I don't feel well.","I have a bad cough and a headache.","It started yesterday evening.","I have an appointment with a doctor at 11:00.","I think I can work from home tomorrow.","Best, Faina"],
+      key: "4 части письма: 1) что болит — <i>I have a bad cough…</i>; 2) когда началось — <i>It started…</i>; 3) что вы делаете — <i>I have an appointment…</i>; 4) когда вернётесь — <i>I think I can work from home tomorrow.</i>" },
+    { id: "5.3", title: "Ответ руководителя", min: 4, tag: "new", type: "choice", instr: "Paulo ответил Faina. Прочитайте и ответьте.",
+      pre: `<div class="card en">Hi Faina,<br>I'm sorry to hear that. Please rest and don't worry about work. Could you send me a sick note from the doctor tomorrow? Feel better soon!<br>Paulo</div>`,
+      qs: [
+        { q: "Is Paulo angry?", o: ["No, he isn't.","Yes, he is."], a: "No, he isn't.", keep: true },
+        { q: "What does he need?", o: ["a sick note from the doctor (справка)","a prescription","an insurance card"], a: "a sick note from the doctor (справка)" },
+        { q: "When?", o: ["tomorrow","today","next week"], a: "tomorrow" }
+      ], key: "Поддержать коллегу: <i>I'm sorry to hear that. · Feel better soon! · Get well soon! · Don't worry about work.</i>" },
+    { id: "5.4", title: "Ваше письмо руководителю", min: 10, type: "text", min_: 50, instr: "Напишите своему руководителю 50–70 слов. Используйте все 4 части и хотя бы 2 модели недели. Текст сохраняется на этом устройстве автоматически.",
+      min: 50, max: 70, ph: "Subject: …\nHi …,\n",
+      checklist: ["тема письма","4 части","<i>have a / hurts / feel</i>","<i>It started…</i>","вежливая просьба","подпись"],
+      key: "Образец — письмо Faina в задании 5.2." },
+    { id: "5.5", title: "Анкета пациента", min: 5, type: "form", instr: "Заполните анкету клиники о себе. Нет аллергий или хронических болезней — пишите <i>None</i>.",
+      fields: [{ l: "Full name" },{ l: "Date of birth", ph: "12/05/1985 (день/месяц)" },{ l: "Phone number" },{ l: "Insurance company" },{ l: "Insurance number" },{ l: "Symptoms" },{ l: "When did it start?" },{ l: "Do you take any medicine?", ph: "yes / no" },{ l: "Allergies (e.g. hay fever)?" },{ l: "Chronic conditions (e.g. asthma)?" }],
+      key: "Дата рождения: в Европе <i>12/05/1985</i> = 12 мая, в США <i>05/12/1985</i> = 12 мая." },
+    { id: "5.6", title: "Мини-тест недели", min: 8, type: "choice", keep: true, instr: "10 вопросов. 9–10 — отлично · 7–8 — повторите шаг 1 · меньше 7 — обсудим на уроке.",
+      qs: [
+        { q: "<i>I have ___ headache.</i>", o: ["a","the","—"], a: "a" },
+        { q: "<i>My eyes ___.</i>", o: ["hurt","hurts"], a: "hurt" },
+        { q: "<i>I don't feel ___.</i>", o: ["good","well"], a: "well" },
+        { q: "«Боль в горле»", o: ["sore throat","sick throat"], a: "sore throat" },
+        { q: "Экстренный номер в Европе", o: ["911","112"], a: "112" },
+        { q: "<i>twice a day</i> =", o: ["2 раза в день","каждые 2 дня"], a: "2 раза в день" },
+        { q: "Вежливо:", o: ["Give me…","Can I have…?"], a: "Can I have…?" },
+        { q: "<i>Is it ___ by my insurance?</i>", o: ["paid","covered"], a: "covered" },
+        { q: "<i>Have you got a cold?</i>", o: ["Yes, I have.","Yes, I got."], a: "Yes, I have." },
+        { q: "<i>I've got toothache. I need to go to the ___.</i>", o: ["dentist","hospital"], a: "dentist" }
+      ] },
+    { id: "5.7", title: "Can-do: оцените себя", min: 3, type: "cando", instr: "Насколько уверенно вы можете это сделать?",
+      items: ["I can say 3 symptoms.","I can understand a medicine label.","I can understand what my insurance covers.","I can make an appointment by phone.","I can write a sick-day email."] }
+  ]
+}
+];
+
+/* =========================================================
+   ЖИВОЙ УРОК (Шаг 4)
+   ========================================================= */
+const CARDS = {
+  needs: "Anna works Mon–Fri until 18:00. She has SaúdeMais insurance from her company. Her Portuguese is basic. She wants an appointment soon.",
+  A: "Card A · Clínica Estrela\nMon–Fri 8:00–20:00\nEnglish-speaking doctors: yes\nSaúdeMais: yes, you pay €15\nNo insurance: €60\nNext free appointment: tomorrow, 18:30\nMetro Rato, 5 min walk\n\nDon't show your card — answer your partner's questions.",
+  B: "Card B · Centro Médico Alfama\nMon–Sat 9:00–17:00\nEnglish-speaking doctor: Tuesdays only\nSaúdeMais: no\nPrice: €45\nNext free appointment: today, 15:00\n10 min walk from Anna's flat\n\nDon't show your card — answer your partner's questions.",
+  T1: "Twist 1 (receptionist): \"Sorry, nothing today. Tomorrow at 18:30 or Friday at 9:00.\" + \"We need your insurance number.\"",
+  T2: "Twist 2 (receptionist): \"Tomorrow there's only a specialist — with SaúdeMais you pay €25, not €15.\" + \"The family doctor speaks English on Friday at 9:00.\""
+};
+const FIX_DEFAULT = [
+  ["I have headache.","I have a headache."],["My back is hurt.","My back hurts."],["I feel me bad.","I feel bad. / I don't feel well."],
+  ["I am sick two days.","I'm sick. It started two days ago."],["My stomach hurt.","My stomach hurts."],["I've got toothache.","✓ Ошибки нет! Это британский вариант."]
+];
+const WALL_DEFAULT = [["I have headache.","I have a headache."],["My back is hurt.","My back hurts."],["What time it opens?","What time does it open?"],["I'm sick two days.","It started two days ago."]];
+
+function reveal(label, content) {
+  const box = h("div", { class: "key hidden" }); if (typeof content === "string") box.innerHTML = content; else box.append(content);
+  const b = h("button", { type: "button", class: "btn ghost small", onclick: () => { box.classList.toggle("hidden"); b.textContent = box.classList.contains("hidden") ? label : "Скрыть"; } }, label);
+  return h("div", { style: "margin:8px 0" }, b, box);
+}
+function timer(min) {
+  let left = min * 60, iv = null;
+  const d = h("span", { class: "tm" });
+  const draw = () => { d.textContent = String(Math.floor(left / 60)).padStart(2, "0") + ":" + String(left % 60).padStart(2, "0"); d.classList.toggle("late", left <= 60); };
+  draw();
+  const b = h("button", { type: "button", class: "btn small", onclick: () => {
+    if (iv) { clearInterval(iv); iv = null; b.textContent = "▶"; }
+    else { iv = setInterval(() => { if (left > 0) { left--; draw(); } else { clearInterval(iv); iv = null; b.textContent = "▶"; } }, 1000); b.textContent = "⏸"; }
+  } }, "▶");
+  const r = h("button", { type: "button", class: "btn small", onclick: () => { clearInterval(iv); iv = null; left = min * 60; b.textContent = "▶"; draw(); } }, "↺");
+  return h("span", { class: "timer" }, "⏱ ", d, b, r);
+}
+const teacherBox = (html, extra) => TEACHER ? h("details", { class: "teacher" }, h("summary", {}, "🔒 Для преподавателя (в режиме показа скрыто)"), h("div", { html }), extra || null) : null;
+const copyBtn = (label, text) => { const b = h("button", { type: "button", class: "btn small dark", onclick: () => copyText(text, b) }, label); return b; };
+
+const STAGES = [
+  { title: "Warm-up и shadowing", min: 10, time: "10:00–10:10",
+    body: () => h("div", { class: "screen" },
+      h("h3", {}, "How are you today — from 1 to 10?"),
+      h("div", { class: "scale" }, Array.from({ length: 10 }, (_, i) => { const b = h("button", { type: "button", onclick: () => { b.parentElement.querySelectorAll("button").forEach(x => x.classList.remove("on")); b.classList.add("on"); } }, String(i + 1)); return b; })),
+      h("h3", { style: "margin-top:16px" }, "Health chat ", h("span", { class: "pill book" }, "учебник 6.4")),
+      h("ol", {}, ["Do you have a healthy diet?","What exercise do you do?","Do you often feel stressed?","Do you get hay fever in summer?"].map(q => h("li", { class: "en" }, q))),
+      h("p", { class: "hint" }, "Опоры: Yes, I eat lots of fruit and vegetables. · I go swimming. It's really good for me. · Yes, at work. I need to relax more."),
+      h("h3", { style: "margin-top:16px" }, "Shadowing"),
+      h("div", { class: "list" }, STEPS[2].tasks[3].items.map(s => h("div", { class: "row" }, sayBtn(s), h("span", { class: "en" }, s))))),
+    teacher: `<p>🗣 <i>Good morning! How are you today — from 1 to 10?</i> Свой пример: <i>I'm a 6 today. I have a cold.</i></p>
+<p>Health chat: студентки задают вопросы друг другу. Ваш пример: <i>I don't always have a healthy diet — I love cake! I do yoga. I feel stressed in December!</i> Для Faina: <i>What does your company do when people feel stressed?</i> Ошибки не исправляем. Вопрос <i>Have you ever been in hospital?</i> пропускаем.</p>
+<p>Shadowing: сначала после вас, потом вместе, потом каждая одну фразу сама. ICQ: <i>First — after me or with me? — After you.</i> Звуки: <i>throat</i>, <i>cough</i> /kɔːf/, <i>a couple of</i> слитно.</p>
+<p>Переход: <i>You know this video from Step 1. Now — only the doctor part.</i></p>` },
+
+  { title: "Input: звонок врачу (VOA)", min: 15, time: "10:10–10:25",
+    body: () => {
+      const q = h("textarea", { rows: 4, placeholder: "Doctor's 4 questions…" }), a = h("textarea", { rows: 4, placeholder: "Doctor's 4 pieces of advice…" });
+      return h("div", { class: "screen" },
+        h("p", {}, h("b", {}, "2a. "), h("span", { class: "en" }, "Who did Anna call? What's her problem?")),
+        h("div", { html: VIDEO(true) }),
+        h("p", {}, h("b", {}, "2b. "), h("span", { class: "en" }, "Watch. Write the doctor's four questions and four pieces of advice.")),
+        h("div", { class: "cols" }, h("label", {}, h("b", {}, "❓ Questions"), q), h("label", {}, h("b", {}, "💊 Advice"), a)),
+        reveal("Показать ответ", `<b>Questions:</b> Do you have a sore throat? · Do you have a cough? · When did you start feeling sick? · Do you have a fever?<br><b>Advice:</b> Drink lots of water. · Rest in bed. · Get lots of sleep. · Don't go to work for a couple of days.`),
+        h("p", { style: "margin-top:12px" }, h("b", {}, "2c. Details "), h("span", { class: "pill cut" }, "можно сократить")),
+        h("ol", { class: "en" }, h("li", {}, "Why does the thermometer say 125?"), h("li", {}, "Is 100.5 °F high?"), h("li", {}, "When can Anna go to work?")),
+        reveal("Показать ответы", "1) It was in her hot coffee. 2) «Not too high» — about 38 °C. 3) In a couple of days."),
+        reveal("Транскрипт (если видео не грузится)", `<span class="en" style="font-size:15px">Dr. Bennett: Hello. This is Dr. Bennett. How can I help you? — Anna: I think I'm sick. — Dr. Bennett: Let me ask you a couple of questions. Do you have a sore throat? — Anna: Yes. I have a sore throat. — Dr. Bennett: Do you have a cough? — Anna: Yes. I have a cough. — Dr. Bennett: When did you start feeling sick? — Anna: This morning. Yesterday I felt great… — Dr. Bennett: Do you have a fever? — Anna: My thermometer says 125 degrees?! … The thermometer was in my hot cup of coffee. — Dr. Bennett: Please take it again, Anna. — Anna: Okay, the thermometer says 100.5 degrees. — Dr. Bennett: 100.5 degrees is not too high. I want you to drink lots of water. Rest in bed and get lots of sleep. — Anna: When can I go to work? — Dr. Bennett: Don't go to work for a couple of days. Call me back in a couple of days.</span>`));
+    },
+    teacher: `<p>До урока найдите в видео начало звонка врачу и запомните минуту.</p><p>ICQ: <i>How many questions? — Four. Write or just listen? — Write.</i></p><p>CCQ <i>a couple of days</i>: <i>One day? — No. About two or three? — Yes.</i></p><p>Переход: <i>Anna says "I have a sore throat". How do we talk about symptoms? Let's look.</i></p>` },
+
+  { title: "Language focus: симптомы", min: 15, time: "10:25–10:40",
+    body: () => {
+      const fixes = store.get("fix", FIX_DEFAULT);
+      const fixList = h("div", {});
+      const drawFix = () => { fixList.innerHTML = ""; fixes.forEach(([w, r]) => { const right = h("span", { class: "right hidden" }, "→ " + r); fixList.append(h("div", { class: "fix" }, h("span", { class: "en" }, w), h("button", { type: "button", class: "btn ghost small", onclick: () => right.classList.toggle("hidden") }, "✓"), right)); }); };
+      drawFix();
+      const add = TEACHER ? (() => { const w = h("input", { type: "text", placeholder: "ошибка из голосовых" }), r = h("input", { type: "text", placeholder: "исправление" });
+        return h("div", { class: "teacher" }, h("b", {}, "🔒 Добавить ошибку из голосовых: "), w, " ", r, " ", h("button", { type: "button", class: "btn small", onclick: () => { if (!w.value.trim()) return; fixes.unshift([w.value.trim(), r.value.trim() || "?"]); store.set("fix", fixes); w.value = r.value = ""; drawFix(); } }, "Добавить"), " ", h("button", { type: "button", class: "btn small ghost", onclick: () => { store.set("fix", FIX_DEFAULT); fixes.splice(0, fixes.length, ...FIX_DEFAULT); drawFix(); } }, "Сбросить")); })() : null;
+      const tiles = [["🤧","I have a cold."],["🤒","I have a fever."],["🦷","I have a toothache. / I've got toothache."],["🤕","I have a headache. / My head hurts."],["🥱","I feel tired."],["🤢","My stomach hurts. / I feel sick."]]
+        .map(([e, a]) => { const ans = h("div", { class: "a hidden en" }, a); return h("button", { type: "button", class: "tile", onclick: () => ans.classList.toggle("hidden") }, h("div", { class: "e" }, e), ans); });
+      return h("div", { class: "screen" },
+        h("h3", {}, "Noticing: find three patterns"),
+        h("ul", { class: "en" }, ["I have a sore throat.","I don't feel well.","My head hurts.","It started this morning.","I've got a cold."].map(s => h("li", {}, s))),
+        reveal("Показать правило", `<table class="t"><tr><th>Модель</th><th>Примеры</th><th>Внимание</th></tr>
+<tr><td><b>I have a + noun</b></td><td><i>a headache, a sore throat, a cough, a fever</i></td><td>без «a» нельзя! (но <i>the flu</i>)</td></tr>
+<tr><td><b>I've got a + noun</b> (BrE)</td><td><i>Have you got a cold? — Yes, I have.</i></td><td>= I have a…</td></tr>
+<tr><td><b>My + body part + hurts</b></td><td><i>My back hurts. My eyes hurt.</i></td><td>одна часть → hurts, несколько → hurt</td></tr>
+<tr><td><b>I feel + adjective</b></td><td><i>I feel tired. I don't feel well.</i></td><td>не <i>I feel me bad</i></td></tr>
+<tr><td><b>It started…</b> (готовая фраза)</td><td><i>yesterday / two days ago</i></td><td>не <i>I'm sick two days</i></td></tr></table>`),
+        h("h3", { style: "margin-top:14px" }, "Fix it! Найдите ошибку"), add, fixList,
+        h("h3", { style: "margin-top:14px" }, "Emoji: say it fast!"), h("div", { class: "tiles" }, tiles),
+        h("h3", { style: "margin-top:14px" }, "In pairs"),
+        h("p", { class: "en" }, "A — doctor: Do you have a…? When did it start? · B — choose 2 emoji and answer. Then swap."));
+    },
+    teacher: `<p>🗣 <i>Find three different patterns. What comes after "have"? After "feel"? "I've got a cold" — new pattern?</i> 👂 нет, = I have a cold.</p>
+<p>CCQ: <i>"My head hurts" — is there a pain? — Yes. One head: hurts or hurt? — Hurts. My eyes? — Hurt.</i> · <i>"I have headache" — what's missing? — a.</i></p>
+<p>Типичные ошибки: <i>My head hurts me</i> · <i>I have a temperature 38</i> → <i>My temperature is 38</i> · <i>Yes, I got</i> → <i>Yes, I have.</i></p>
+<p>Переход: <i>Anna needs a doctor. But which clinic? Let's find out.</i></p>` },
+
+  { title: "Info Gap: Which clinic for Anna?", min: 15, time: "10:40–10:55",
+    body: () => {
+      let choice = ""; const why = h("textarea", { rows: 3, placeholder: "Because…" });
+      const btns = ["Clínica Estrela","Centro Médico Alfama"].map(c => h("button", { type: "button", class: "opt", onclick: () => { choice = c; btns.forEach(b => b.classList.toggle("on", b.textContent === c)); } }, c));
+      return h("div", { class: "screen" },
+        h("div", { class: "card" }, h("h4", {}, "Anna's needs"), h("p", { class: "en" }, CARDS.needs)),
+        h("p", {}, "📩 Свою карточку клиники вы получите в личные сообщения Zoom. Не показывайте её — спрашивайте и отвечайте!"),
+        h("h3", {}, "Ask your partner"),
+        h("ul", { class: "en" }, ["What time does it open / close?","Do the doctors speak English?","Do they accept SaúdeMais insurance?","When is the next free appointment?","How much does it cost?","Where is it?"].map(s => h("li", {}, s))),
+        h("h3", { style: "margin-top:14px" }, "Your decision"), h("div", { class: "opts" }, btns), why,
+        reveal("Показать решение", "<i>Clínica Estrela — it's open after work, the doctors speak English, and her insurance covers it (€15). Alfama has an appointment today, but at 15:00 Anna is at work, the English-speaking doctor is only on Tuesdays, and it isn't covered (€45).</i>"));
+    },
+    teacher: `<p>Карточку A — Tatiana, карточку B — Faina, в личные сообщения Zoom (кнопки ниже копируют текст).</p><p>🗣 <i>You have one clinic each. Don't show it — ask and answer. Then choose the best clinic for Anna and say why.</i></p><p>ICQ: <i>Can you show your card? — No. Do you read or ask? — Ask. What do you decide? — The best clinic.</i></p><p>Ошибки: <i>What time it opens?</i> → <i>What time does it open?</i> · <i>Does the doctors speak…?</i> → <i>Do the doctors…?</i></p>`,
+    extra: () => h("div", { class: "copyrow" }, copyBtn("📋 Карточка A (Tatiana)", CARDS.A), copyBtn("📋 Карточка B (Faina)", CARDS.B)) },
+
+  { title: "Role-play: Call the clinic", min: 25, time: "10:55–11:20",
+    body: () => h("div", { class: "screen" },
+      h("p", {}, h("b", {}, "5a. Prepare (3 min): "), "choose 2 symptoms and say when it started."),
+      h("div", { class: "card" }, h("h4", {}, "Useful phrases"), h("ul", { class: "en" }, ["I'd like to make an appointment, please.","I have a… / My… hurts.","It started…","Is there anything earlier / later?","Is it covered by my insurance?","How much do I pay?","Could you repeat that, please?","Could you spell that?"].map(s => h("li", {}, s)))),
+      h("div", { class: "cols" },
+        h("div", { class: "card" }, h("h4", {}, "👩 Patient · Anna"), h("p", { class: "en" }, "Choose 2 symptoms. Say when it started. Make an appointment. Ask about insurance. Your insurance number: SM-4471-208.")),
+        h("div", { class: "card" }, h("h4", {}, "🧑‍💼 Receptionist · Clínica Estrela"), h("p", { class: "en" }, "Clínica Estrela, good morning. How can I help? · What's the problem? · When did it start? · Do you have insurance? · Your name / date of birth / phone number, please?"))),
+      h("p", {}, h("b", {}, "5b. "), "Attempt 1 → feedback → Attempt 2 (swap roles). Listen for the twist! 🌀"),
+      h("p", {}, h("b", {}, "5c. At the doctor's "), h("span", { class: "pill cut" }, "можно сократить")),
+      h("p", { class: "en" }, "Do I need a prescription? · How often do I take it? · Is the medicine covered?")),
+    teacher: `<p><b>Попытка 1 (6 мин):</b> Tatiana — Анна, Faina — администратор, ей уходит Twist 1. → <b>Обратная связь (3 мин):</b> 1 удачная фраза + 2 исправления. → <b>Попытка 2 (6 мин):</b> меняются ролями, Twist 2.</p>
+<p>5c: вы — Dr. Silva, вопросы врача из видео + <i>Do you have any allergies? Asthma? Hay fever?</i> С рецептом лекарство покрыто на 50%.</p><p>Заполняйте рубрику ниже и выписывайте ошибки для Mistake Wall. Zoom упал — звонок в WhatsApp.</p>`,
+    extra: () => { const crit = ["Беглость","Точность","Диапазон","Взаимодействие"]; const saved = store.get("rubric", {});
+      const tbl = h("table", { class: "t" }, h("tr", {}, h("th", {}, "Критерий"), SETTINGS.students.map(s => h("th", {}, s))),
+        crit.map(c => h("tr", {}, h("td", {}, c), SETTINGS.students.map(s => { const sel = h("select", {}, ["—","1","2","3","4"].map(v => h("option", { value: v }, v))); sel.value = saved[s + c] || "—"; sel.onchange = () => { saved[s + c] = sel.value; store.set("rubric", saved); }; return h("td", {}, sel); }))));
+      return h("div", {}, h("div", { class: "copyrow" }, copyBtn("📋 Twist 1", CARDS.T1), copyBtn("📋 Twist 2", CARDS.T2)),
+        h("p", {}, h("b", {}, "Рубрика речи (1–4)")), tbl, h("p", { class: "hint" }, "1 — сильно мешает · 2 — с помощью · 3 — сама, 1–2 ошибки · 4 — свободно, решает поворот сама"),
+        copyBtn("📋 Скопировать рубрику", () => "")); } },
+
+  { title: "Mistake Wall · самооценка · next stop", min: 10, time: "11:20–11:30",
+    body: () => {
+      const wall = store.get("wall", WALL_DEFAULT); const list = h("div", {});
+      const draw = () => { list.innerHTML = ""; wall.forEach(([w, r], i) => { const right = h("span", { class: "right hidden" }, "→ " + r);
+        list.append(h("div", { class: "fix" }, h("span", { class: "wrong en" }, w), h("button", { type: "button", class: "btn ghost small", onclick: () => right.classList.toggle("hidden") }, "Исправить"), right,
+          TEACHER ? h("button", { type: "button", class: "btn small ghost noshow", title: "Удалить", onclick: () => { wall.splice(i, 1); store.set("wall", wall); draw(); } }, "✕") : null)); }); };
+      draw();
+      const add = TEACHER ? (() => { const w = h("input", { type: "text", placeholder: "ошибка с урока" }), r = h("input", { type: "text", placeholder: "исправление" });
+        return h("div", { class: "teacher" }, h("b", {}, "🔒 Добавить на стену: "), w, " ", r, " ", h("button", { type: "button", class: "btn small", onclick: () => { if (!w.value.trim()) return; wall.push([w.value.trim(), r.value.trim() || "?"]); store.set("wall", wall); w.value = r.value = ""; draw(); } }, "Добавить")); })() : null;
+      const rate = T.cando({ id: "thu", items: ["I can say 3 symptoms.","I can make an appointment.","I can ask about insurance."] });
+      return h("div", { class: "screen" }, h("h3", {}, "🧱 Mistake Wall"), h("p", { class: "hint" }, "Без имён. Исправляем вместе."), add, list,
+        h("h3", { style: "margin-top:14px" }, "How confident are you?"), rate.el,
+        h("div", { class: "out" }, h("b", {}, "Next stop: "), "Шаг 5 — письмо руководителю и мини-тест, до " + SETTINGS.writingDeadline + ". ", h("a", { href: "#fri" }, "Открыть шаг 5 →"), h("br"), h("span", { class: "en" }, "Next week — Anna's new job!")));
+    },
+    teacher: `<p>4–5 ошибок с урока и из голосовых, без имён. Британские варианты (<i>I've got toothache, go to hospital, I feel ill</i>) на стену не выносим.</p><p>🗣 <i>Next stop: Step 5 — an email to your manager and a mini-test, by Sunday 8 pm. Next week — Anna's new job!</i></p>` }
+];
+
+const GAMES_ILL = [["the flu","fever, headache, everything hurts, very tired"],["a cold","cough, sore throat, sneeze, no high fever"],["toothache","tooth hurts, can't eat"],["hay fever","sneeze, eyes hurt, in spring / summer"],["a stomachache","stomach hurts, feel sick"]];
+function gamesBank() {
+  if (!TEACHER) return null;
+  const out = h("div", { class: "card" }, "—");
+  return h("details", { class: "teacher" }, h("summary", {}, "🎲 Банк замен: 3 игры (для преподавателя)"),
+    h("p", {}, h("b", {}, "Diagnosis (5–7 мин). "), "Нажмите, отправьте болезнь одной студентке в личные. Вторая — врач, только yes/no вопросы, угадать за 6."),
+    h("button", { type: "button", class: "btn small", onclick: () => { const [ill, s] = GAMES_ILL[Math.floor(Math.random() * GAMES_ILL.length)]; out.innerHTML = `<b>${ill}</b> — <span class="hint">${s}</span> `; out.append(copyBtn("📋 Копировать", `Your illness: ${ill}. Symptoms: ${s}. Answer only Yes/No!`)); } }, "🎲 Случайная болезнь"), out,
+    h("p", {}, h("b", {}, "Doctor's Bingo (5 мин). "), "Сетка 3×3 из слов недели. Вы объясняете, не называя: ", h("i", {}, "You go there to buy medicine."), " → pharmacy."),
+    h("p", { class: "hint" }, "Слова: headache, toothache, sore throat, cough, fever, cold, flu, stomachache, appointment, prescription, pharmacy, medicine, dentist, aspirin, insurance, covered"),
+    h("p", {}, h("b", {}, "Pharmacy Board Race (5 мин). "), "На экране проблемы, студентки быстро и вежливо просят лекарство: ", h("i", {}, "Can I have something for a cough, please?"), " Грубо — очко не засчитывается."),
+    h("p", { class: "hint en" }, "a cough · a headache · can't sleep · hay fever · a sore throat · a stomachache · a fever · toothache"));
+}
+
+/* =========================================================
+   РЕНДЕР
+   ========================================================= */
+const RESULTS = {};
+const doneKey = id => "done:" + id;
+function stepProgress(step) { const n = step.tasks.length; if (!n) return { d: 0, n: 0 }; return { d: step.tasks.filter(t => store.get(doneKey(t.id), false)).length, n }; }
+
+function renderWho() {
+  const cur = store.get("student", "");
+  const w = $("#who"); w.innerHTML = "";
+  w.append(h("span", {}, "Я:"), SETTINGS.students.map(s => h("button", { class: cur === s ? "on" : "", onclick: () => { store.set("student", s); renderWho(); } }, s)));
+  if (TEACHER) w.append(h("span", { class: "pill", style: "background:#4F6D8A;color:#fff" }, "режим преподавателя"));
+}
+function renderTabs(active) {
+  const t = $("#tabs"); t.innerHTML = "";
+  t.append(h("a", { href: "#", class: active === "" ? "on" : "" }, "Обзор"));
+  STEPS.forEach(s => { const p = stepProgress(s); t.append(h("a", { href: "#" + s.id, class: active === s.id ? "on" : "" }, `${s.n} · ${s.title}`, p.n && p.d === p.n ? h("span", { class: "ok" }, " ✓") : null)); });
+  t.append(h("a", { href: SETTINGS.home }, "← Все недели"));
+}
+
+function renderOverview(app) {
+  app.append(
+    h("div", { class: "hero" }, h("span", { class: "tag" }, "Week 6 · " + SETTINGS.dates),
+      h("h1", {}, "Health & Insurance"),
+      h("p", {}, "Анна в Лиссабоне заболела. Ей нужно предупредить работу, сходить в аптеку, записаться к врачу и разобраться, что покрывает страховка. Эту неделю мы проживём вместе с ней."),
+      h("p", { class: "meta" }, `Живой урок: ${SETTINGS.lessonDate}, ${SETTINGS.lessonTime} · `, h("a", { href: SETTINGS.zoom, target: "_blank", rel: "noopener", style: "color:#FFD3BF" }, "Zoom ↗"), ` · Письмо и итоги: до ${SETTINGS.writingDeadline}`)),
+    !store.get("student", "") ? h("div", { class: "box" }, "👋 Выберите своё имя вверху справа — тогда ответы уйдут преподавателю под вашим именем.") : null,
+    h("div", { class: "grid" }, STEPS.map(s => { const p = stepProgress(s);
+      return h("a", { class: "stepcard", href: "#" + s.id }, h("span", { class: "n" }, s.n), h("b", {}, s.title), h("span", { class: "s" }, s.sub), h("span", {}, h("span", { class: "skill" }, s.skill)), h("span", { class: "s" }, "⏱ " + s.time + " · " + s.deadline),
+        p.n ? h("div", { class: "bar" }, h("i", { style: `width:${Math.round(p.d / p.n * 100)}%` })) : null); })),
+    h("div", { class: "box green" }, h("b", {}, "Главная фраза недели: "), h("span", { class: "en" }, "I have a headache. · My back hurts. · I feel tired. · It started yesterday."), h("br"),
+      h("span", { class: "hint" }, "В учебнике вы увидите британское I've got a headache — это тоже правильно.")));
+}
+
+function renderStep(app, step) {
+  app.append(h("div", { class: "hero" }, h("span", { class: "tag" }, step.label),
+    h("h1", {}, step.title + " — " + step.sub),
+    h("p", {}, h("span", { class: "skill" }, step.skill), " ⏱ " + step.time + " · " + step.deadline),
+    h("p", {}, step.goal)));
+  if (TEACHER && step.teacher) app.append(h("details", { class: "teacher" }, h("summary", {}, "🎓 На занятии: как провести этот шаг вживую"), h("div", { html: step.teacher })));
+  step.tasks.forEach(t => app.append(renderTask(t)));
+  app.append(h("div", { class: "out" }, "✔ ", h("b", {}, "Результат шага: "), step.out));
+  app.append(h("div", { class: "submit" }, h("p", {}, "Всё готово? Отправьте ответы этого шага преподавателю."), h("button", { class: "btn", onclick: () => submitStep(step) }, "📨 Отправить ответы")));
+}
+
+function renderTask(t) {
+  const r = T[t.type](t); RESULTS[t.id] = r;
+  const res = h("span", { class: "res" });
+  const saved = store.get("score:" + t.id, null); if (saved && saved.total) res.textContent = `Последний результат: ${saved.ok} из ${saved.total}`;
+  const key = t.key ? h("div", { class: "key hidden", html: "💡 " + t.key }) : null;
+  const setDone = () => { store.set(doneKey(t.id), true); renderTabs(location.hash.slice(1)); };
+  const actions = h("div", { class: "actions" });
+  if (r.auto) {
+    actions.append(
+      h("button", { type: "button", class: "btn", onclick: () => { const c = r.check(); store.set("score:" + t.id, c); res.textContent = `${c.ok} из ${c.total}` + (c.ok === c.total ? " 🎉 Отлично!" : ""); if (c.ok === c.total && key) key.classList.remove("hidden"); setDone(); } }, "Проверить"),
+      h("button", { type: "button", class: "btn ghost", onclick: () => { r.reveal(); if (key) key.classList.remove("hidden"); setDone(); } }, "Показать ответ"));
+  } else {
+    if (key) actions.append(h("button", { type: "button", class: "btn ghost", onclick: () => key.classList.toggle("hidden") }, t.type === "text" ? "Показать образец" : "Показать ключ"));
+    const d = h("button", { type: "button", class: "btn green" }, store.get(doneKey(t.id), false) ? "✓ Сделано" : "Отметить: сделано");
+    d.onclick = () => { setDone(); d.textContent = "✓ Сделано"; };
+    actions.append(d);
+  }
+  actions.append(res);
+  return h("section", { class: "task" + (t.tag ? " " + t.tag : ""), id: "t-" + t.id },
+    h("div", { class: "th" }, h("span", { class: "num" }, t.id), h("h3", {}, t.title), t.min ? h("span", { class: "pill" }, "⏱ " + t.min + " мин") : null,
+      t.tag === "new" ? h("span", { class: "pill new" }, "новое") : null, t.tag === "book" ? h("span", { class: "pill book" }, "учебник") : null),
+    t.instr ? h("div", { class: "instr", html: t.instr }) : null,
+    t.pre ? h("div", { html: t.pre }) : null,
+    r.el, key, actions);
+}
+
+let stageIdx = 0;
+function renderThu(app) {
+  app.append(h("div", { class: "hero noshow" }, h("span", { class: "tag" }, "Шаг 4 · Живая практика"),
+    h("h1", {}, "Live lesson · " + SETTINGS.lessonDate),
+    h("p", {}, SETTINGS.lessonTime + " · ", h("a", { href: SETTINGS.zoom, target: "_blank", rel: "noopener", style: "color:#FFD3BF" }, "Войти в Zoom ↗")),
+    h("p", {}, "Главная задача урока: записаться к врачу по телефону и спросить про страховку.")));
+  const nav = h("div", { class: "stagenav" });
+  const holder = h("div", {});
+  const draw = () => {
+    nav.innerHTML = "";
+    STAGES.forEach((s, i) => nav.append(h("button", { type: "button", class: i === stageIdx ? "on" : "", onclick: () => { stageIdx = i; draw(); } }, `${i + 1} · ${s.title}`)));
+    nav.append(h("button", { type: "button", onclick: togglePresent }, "🖥 Режим показа"));
+    const s = STAGES[stageIdx];
+    holder.innerHTML = "";
+    holder.append(h("div", { class: "stage" },
+      h("div", { class: "sth" }, h("h2", {}, `${stageIdx + 1}. ${s.title}`), h("span", {}, h("span", { class: "pill" }, s.time), " ", timer(s.min))),
+      s.body(),
+      teacherBox(s.teacher, s.extra ? s.extra() : null),
+      h("div", { class: "actions" },
+        stageIdx > 0 ? h("button", { type: "button", class: "btn ghost", onclick: () => { stageIdx--; draw(); scrollTo(0, 0); } }, "← Назад") : null,
+        stageIdx < STAGES.length - 1 ? h("button", { type: "button", class: "btn", onclick: () => { stageIdx++; draw(); scrollTo(0, 0); } }, "Дальше →") : null)));
+    // кнопка копирования рубрики
+    const rb = holder.querySelector(".teacher .copyrow ~ button.btn.dark:last-of-type");
+    if (rb && stageIdx === 4) rb.onclick = () => { const sv = store.get("rubric", {}); copyText(SETTINGS.students.map(st => st + ": " + ["Беглость","Точность","Диапазон","Взаимодействие"].map(c => c + " " + (sv[st + c] || "—")).join(", ")).join("\n"), rb); };
+  };
+  draw();
+  app.append(nav, holder, gamesBank());
+  if (TEACHER) app.append(h("div", { class: "box noshow" }, h("b", {}, "Подсказка. "), "Студенткам показывайте вкладку в «Режиме показа» — блоки преподавателя там скрыты. Карточки клиник и повороты на сайте студенток не видны вообще: отправляйте их кнопками копирования в личные сообщения Zoom."));
+}
+
+function togglePresent() { document.body.classList.toggle("present"); scrollTo(0, 0); }
+document.addEventListener("keydown", e => { if (e.key === "Escape" && document.body.classList.contains("present")) togglePresent(); });
+
+/* ========== отправка ответов ========== */
+async function submitStep(step) {
+  const name = store.get("student", "");
+  if (!name) { alert("Сначала выберите своё имя вверху страницы."); scrollTo(0, 0); return; }
+  const rows = step.tasks.filter(t => RESULTS[t.id]).map(t => {
+    const c = RESULTS[t.id].check();
+    return { date: new Date().toLocaleString("ru-RU"), student: name, week: SETTINGS.week + " · " + SETTINGS.weekTitle, day: step.label, task: t.id + " " + t.title, type: t.type, answer: c.summary, result: c.total ? `${c.ok}/${c.total}` : "открытое", comment: "" };
+  });
+  const text = `${name} · ${SETTINGS.week} · ${step.label}\n` + rows.map(r => `${r.task}: ${r.answer} (${r.result})`).join("\n");
+  let sent = false;
+  if (SETTINGS.submitUrl) {
+    try {
+      for (const row of rows) await fetch(SETTINGS.submitUrl, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(row) });
+      sent = true;
+    } catch (e) { sent = false; }
+  }
+  const ta = h("textarea", {}); ta.value = text;
+  const close = () => m.remove();
+  const cb = h("button", { class: "btn ghost" }, "📋 Скопировать ответы");
+  cb.onclick = () => copyText(text, cb);
+  const m = h("div", { class: "modal", onclick: e => { if (e.target === m) close(); } }, h("div", {},
+    h("h2", {}, sent ? "Готово! 🎉" : "Почти готово"),
+    h("p", {}, sent ? "Ответы отправлены преподавателю. На всякий случай ниже копия: если хотите, вставьте её в чат группы." : "Отправить автоматически не получилось. Скопируйте ответы и вставьте их в чат группы."),
+    ta, h("div", { class: "actions" }, cb, h("button", { class: "btn", onclick: close }, "Закрыть"))));
+  document.body.append(m);
+}
+
+/* ========== роутер ========== */
+function route() {
+  const id = location.hash.replace("#", "");
+  const app = $("#app"); app.innerHTML = "";
+  if (document.body.classList.contains("present") && id !== "thu") document.body.classList.remove("present");
+  renderTabs(id); renderWho();
+  const step = STEPS.find(s => s.id === id);
+  if (!step) renderOverview(app);
+  else if (step.id === "thu") renderThu(app);
+  else renderStep(app, step);
+  scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
